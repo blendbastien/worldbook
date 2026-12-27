@@ -1,0 +1,46 @@
+name: Worldbook 2.0.0 · Publication
+on:
+  push:
+    branches: [codex/publication-v2.0.0]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'blendbastien/worldbook' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 'daf9c179a51dfc5aba84ecd088804d07888a3e0b'
+          persist-credentials: false
+      - name: Tester les sources et vérifier le paquet
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "daf9c179a51dfc5aba84ecd088804d07888a3e0b"
+          test "$(git rev-parse HEAD^{tree})" = "c25050134da8766c212a764d9e3bd7290718251c"
+          test "$(jq -r .version module.json)" = "2.0.0"
+          if node --experimental-default-type=module -e "" 2>/dev/null; then
+            node --experimental-default-type=module tests/data.mjs
+          else
+            node tests/data.mjs
+          fi
+          python3 tools/package.py
+          echo "e961fcd1a0aa34dcd9a4a96714d9dceacd82c9966bcfda9fbc79429d46662e08  module.json" | sha256sum --check
+          echo "1c50c01a1bf8a478f97c91328bf8bd5139ef12960be2210f36b49fcb0e8d2214  build/last-horizon-worldbook.zip" | sha256sum --check
+      - name: Publier puis comparer les deux fichiers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=blendbastien/worldbook
+          test "$(gh api repos/$repo/commits/main --jq .sha)" = "daf9c179a51dfc5aba84ecd088804d07888a3e0b"
+          test "$(gh api repos/$repo/releases/latest --jq .tag_name)" = "v1.11.0"
+          gh release create v2.0.0 module.json build/last-horizon-worldbook.zip \
+            --repo "$repo" --target "daf9c179a51dfc5aba84ecd088804d07888a3e0b" --latest \
+            --title "Worldbook · Manhwa 2.0.0 — Atlas des neuf mondes" \
+            --notes "Refonte pour Foundry VTT 13. Neuf panoramas embarqués, présentations et enjeux encyclopédiques, 222 notices révisées, recherche transversale et signets locaux. Les textes de la 1.11.0 restent dans Archives. Conservation des réglages et des accès depuis Carte Stellaire Manhwa."
+          mkdir -p "$RUNNER_TEMP/verification"
+          gh release download v2.0.0 -R "$repo" -D "$RUNNER_TEMP/verification"
+          cmp module.json "$RUNNER_TEMP/verification/module.json"
+          cmp build/last-horizon-worldbook.zip "$RUNNER_TEMP/verification/last-horizon-worldbook.zip"
