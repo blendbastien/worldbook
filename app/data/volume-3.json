@@ -1,0 +1,393 @@
+{
+  "inertia": {
+    "galaxies": [
+      {
+        "title": "Voie Lactée",
+        "body": "La Voie lactée est la plus ancienne des galaxies habitées. En raison de son extrême éloignement, seul son nom est connu sur Inertia."
+      },
+      {
+        "title": "Abelane",
+        "body": "Abelane abrite les plus grandes corporations. L’exploitation des ressources et la production industrielle occupent une place centrale dans une économie tournée vers le développement."
+      },
+      {
+        "title": "Doramon",
+        "body": "Doramon reste inexplorée. D’après les rares informations qui circulent à son sujet, tous ses habitants posséderaient une intelligence surhumaine."
+      },
+      {
+        "title": "Erethian",
+        "body": "Le sel et les épices font la réputation d’Erethian. L’activité des marchands dépend largement de l’approvisionnement en provenance de cette galaxie."
+      },
+      {
+        "title": "Holstein",
+        "body": "Les naines orange constituent la majeure partie des étoiles d’Holstein. Autrefois peuplée, la galaxie est aujourd’hui calme. Le sort des civilisations qui y ont vécu demeure inconnu."
+      },
+      {
+        "title": "La Couronne de Laurier",
+        "body": "La conscience des Omnitrons est apparue dans la Couronne de Laurier. De cet éveil est né Aurelius, le Roi-Philosophe. La galaxie fut également le théâtre de la première guerre mécanique."
+      },
+      {
+        "title": "Mollis-II",
+        "body": "Mollis-II est une galaxie vouée à la villégiature. Elle doit en grande partie sa renommée au Félicité, le plus prestigieux de ses vaisseaux de croisière."
+      },
+      {
+        "title": "Sigma",
+        "body": "Première cible de la Légion du Chaos, Sigma a été ravagée par les créatures automatisées."
+      },
+      {
+        "title": "Sigmar-III",
+        "body": "Les Omnitrons ont trouvé refuge après la guerre à Sigmar-III, une galaxie voisine de Sigma."
+      },
+      {
+        "title": "Silverchain",
+        "body": "Comme Abelane, Silverchain est une galaxie fortement industrialisée. Elle se distingue par l’ampleur de sa chaîne d’approvisionnement et par ses industries spécialisées dans la production de masse."
+      },
+      {
+        "title": "Tia’nua",
+        "body": "Tia’nua est une galaxie morte. La Légion du Chaos l’a détruite sous le commandement du Lord Ravager Zephyro."
+      }
+    ],
+    "planets": [
+      {
+        "title": "New Londinium — la Forge de l’IBC",
+        "body": "New Londinium est un centre industriel réputé pour l’efficacité de ses chaînes de production en série. Un nuage noir recouvre en permanence le ciel de la planète. La pollution a fait disparaître la végétation et l’accès à l’air pur est désormais réservé aux élites."
+      },
+      {
+        "title": "Adlivun — le Monde-Diamant",
+        "body": "Shatteron est né sur le Monde-Diamant pendant la guerre mécanique et l’invasion de l’Essaim. Lors de son ascension au rang d’Aion de la Destruction, il a carbonisé toute la surface de sa planète natale. Toute forme de vie a également disparu du système stellaire d’Adlivun."
+      },
+      {
+        "title": "Moonshield — le Monde Écrasé",
+        "body": "Ce monde d’origine nordique fut le premier à survivre à une attaque de la Légion du Chaos. Malgré le bouclier impénétrable qui entourait Moonshield, un Lord Ravager parvint à atteindre le cœur de la planète. Elle s’effondra sur elle-même, entraînant la destruction de tout ce qu’elle abritait."
+      },
+      {
+        "title": "Izumo — la Plaine des Sabres",
+        "body": "La culture d’Izumo accordait une place centrale au fer, aux valeurs et aux préceptes des guerriers. Pour combattre les Kamis, les forgerons réunirent les 70 000 lames qui subsistaient sur la planète et en forgèrent 12 nouvelles.\n\nEn moins de 10 générations, Izumo se transforma en une vaste cité futuriste. Les Kamis en détruisirent toute la surface."
+      },
+      {
+        "title": "Takamagahara — le Royaume Divin",
+        "body": "Sous le soleil noir, Takamagahara demeure suspendu au-dessus d’Izumo. Les Kamis qui peuplent ce royaume descendirent sur la terre des vivants pour en exterminer les habitants. Surpris par la force de la résistance, ils menèrent une guerre qui dura des décennies et s’acheva par l’anéantissement de la surface d’Izumo."
+      }
+    ],
+    "geography": [
+      {
+        "title": "La station et les mondes environnants",
+        "body": "Les galaxies du monde d’Inertia rassemblent une grande diversité de systèmes solaires, de nébuleuses et de planètes. Ces mondes se distinguent par la variété des phénomènes qui s’y manifestent et par la richesse des idées de leurs habitants.\n\nLa station Inertia compte parmi les plus grandes stations artificielles de sa galaxie. Les routes des marchands s’y croisent et de nombreux penseurs de premier plan s’y rencontrent."
+      }
+    ],
+    "factions": [
+      {
+        "title": "IBC — Interastral Barrier Corporation",
+        "body": "Placée sous l’autorité de l’Aion de la Préservation, l’IBC assure le maintien de la paix dans les galaxies. Ses émissaires négocient des accords, protègent les populations et mettent en relation les mondes en mesure de s’entraider. La corporation combat directement la Légion du Chaos."
+      },
+      {
+        "title": "Les Légionnaires du Chaos",
+        "body": "Les Légionnaires constituent la plus puissante force de Shatteron, l’Aion de la Destruction. Déployés à travers la galaxie pour y répandre le chaos, ils réduisent en cendres tout ce qui se trouve sur leur passage."
+      },
+      {
+        "title": "Les Pionniers de l’Horizon",
+        "body": "Héritiers de la volonté du Pionnier, les Pionniers de l’Horizon sillonnent la galaxie. Au fil de leurs voyages, ils s’immiscent dans les affaires des mondes qu’ils traversent."
+      }
+    ],
+    "places": [
+      {
+        "title": "Station Inertia",
+        "body": "La station Inertia est le centre démographique, économique et technologique de la majorité des galaxies. Sa population cosmopolite côtoie une multitude d’organisations dont les activités et les offres de contrats se concentrent en un même lieu."
+      },
+      {
+        "title": "Resort Planet — Astropolis",
+        "body": "Astropolis est une planète de villégiature. Son offre de séjours cible en particulier les personnes éprouvées par la surcharge de travail, le stress et le manque de sommeil. Le billet proposé à 5 099 C inclut le voyage."
+      },
+      {
+        "title": "GreenHill",
+        "body": "De vastes plaines fleuries s’étendent à perte de vue sur GreenHill. Les couleurs des fleurs et du feuillage des arbres font de cette planète une destination prisée des couples."
+      },
+      {
+        "title": "Harlow-VI",
+        "body": "Harlow-VI est une planète entièrement conçue pour provoquer la peur. Elle vise à raviver le sentiment d’impuissance et de désespoir des premières frayeurs chez les visiteurs que les épreuves ont rendus insensibles au danger."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain Galactique",
+        "body": "Les humains galactiques peuplent une dizaine de systèmes solaires. Leurs cultures varient considérablement d’un monde à l’autre. Sans prédominance particulière en matière de force ou d’intelligence, ils se distinguent par leur capacité d’adaptation et leur aptitude à saisir les occasions qui se présentent.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Foxiens",
+        "body": "Les Foxiens portent des oreilles et une queue de renard. Leur empathie leur permet de percevoir dès leur arrivée l’état d’esprit des personnes réunies en un lieu. Leurs vastes clans familiaux entretiennent une mémoire orale si fidèle qu’un affront peut toucher trois générations.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Lupans",
+        "body": "Les Lupans sont des guerriers aux crocs acérés. Leurs meutes obéissent à une hiérarchie stricte et à un code d’honneur exigeant. Un Lupan solitaire est généralement en mission ou en exil. Dans les deux cas, il reste dangereux. Les contrats de ces mercenaires d’élite de la Coalition de Défense passent par l’alpha de la meute.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Omnitron",
+        "body": "L’origine de ces êtres mécaniques doués de pensée fait encore débat. Les Omnitrons ont obtenu la citoyenneté en l’an stellaire 31 400, au terme du plus long procès de l’histoire de la station.\n\nLeur esprit logique s’accompagne d’une passion que chacun choisit et cultive avec une intensité singulière. Elle peut porter sur un art, une science ou un jeu.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Astrites",
+        "body": "Le corps humanoïde des Astrites est entièrement recouvert d’astral. Cette couche obscure a la profondeur d’un trou noir. Au contact du monde extérieur, cette enveloppe forme un liseré de lumière vive qui dessine chaque contour de leur silhouette.",
+        "badge": "JOUABLE — RARE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "A.S. 0",
+        "body": "Pargod, l’Aion de la Préservation, commence à ériger le Mur des Comètes Célestes pour protéger l’univers des menaces extérieures."
+      },
+      {
+        "title": "A.S. 8 214",
+        "body": "Une grande partie de la galaxie s’unit sous la bannière de l’IBC pour préserver la paix."
+      },
+      {
+        "title": "A.S. 31 356",
+        "body": "La guerre d’indépendance des Omnitrons éclate et dévaste les mondes mécaniques."
+      },
+      {
+        "title": "A.S. 44 780",
+        "body": "Les premières Anomalies apparaissent aux quatre coins de la galaxie."
+      },
+      {
+        "title": "A.S. 44 792 — cycle en cours",
+        "body": "La Grande Penseuse élabore la théorie du « Couloir de Verre Imaginaire ». Selon cette théorie, le Couloir permettra de circuler librement au sein des systèmes solaires et de passer d’une galaxie à l’autre sans restriction."
+      }
+    ]
+  },
+  "nova": {
+    "geography": [
+      {
+        "title": "Anchorage",
+        "body": "Le front de mer de Novastella se distingue par ses façades lumineuses et son architecture soignée. Les équipes de l’ANEX y interviennent dès l’apparition des anomalies, dont les traces les plus récentes restent visibles dans le quartier."
+      },
+      {
+        "title": "Sophora",
+        "body": "Les quartiers résidentiels de Sophora associent un cadre paisible à une vie de voisinage intense. Des anomalies peuvent surgir sans préavis dans les lieux les plus familiers. Les habitants vivent sous une tension permanente qu’ils ont appris à dissimuler."
+      },
+      {
+        "title": "L’Union",
+        "body": "Les sièges des agences et des corporations occupent les édifices monumentaux à l’architecture futuriste de l’Union. Des flux continus de passants et d’informations traversent ce quartier où se prennent les grandes décisions de Novastella. C’est aussi là que les anomalies ont les répercussions les plus lourdes."
+      },
+      {
+        "title": "L’Horizon School",
+        "body": "Le campus sécurisé de l’Horizon School accueille les Éveillés en formation. Les étudiants y suivent des programmes intensifs sous surveillance constante. L’académie a formé certains des meilleurs agents de Novastella et plusieurs de ses Éveillés les plus instables."
+      },
+      {
+        "title": "Le Simmer",
+        "body": "Officiellement interdit d’accès, le Simmer concentre une forte densité d’anomalies permanentes au comportement instable. Les Proxys et les agences utilisent le quartier comme terrain d’expérimentation sous le dôme."
+      }
+    ],
+    "factions": [
+      {
+        "title": "L’ANEX",
+        "body": "L’ANEX est l’agence gouvernementale chargée de la gestion des anomalies. Sous le contrôle effectif de Nova Enterprise, elle recrute, forme et surveille les Éveillés inscrits à son registre.\n\nSa mission de neutralisation des Néantres comporte un second volet tenu secret. L’agence doit également contenir les Éveillés susceptibles de provoquer de nouvelles anomalies."
+      },
+      {
+        "title": "Nova Enterprise",
+        "body": "Nova Enterprise exerce un contrôle de fait sur l’ANEX. La corporation poursuit ses propres travaux sur l’étude et l’exploitation des anomalies. Une partie de ses objectifs demeure inconnue et ses intérêts divergent parfois des impératifs de sécurité publique."
+      },
+      {
+        "title": "Les Proxys",
+        "body": "Les Proxys sont des pirates informatiques spécialisés dans les communications au sein des anomalies. Depuis l’extérieur, ils maintiennent la liaison entre les agents entrés dans les Néantres et le reste de la ville. L’ANEX tolère cette activité officieuse, devenue indispensable à ses interventions."
+      },
+      {
+        "title": "Les Agences Indépendantes",
+        "body": "L’ouverture des licences a permis à des dizaines de petites équipes d’intervenir légalement sur les anomalies. Leurs motivations et leur efficacité varient considérablement. Certaines maîtrisent leurs interventions, tandis que d’autres provoquent des dégâts supérieurs à ceux des Néantres."
+      },
+      {
+        "title": "Les Éveillés Clandestins",
+        "body": "Les Éveillés clandestins ont acquis leurs capacités au contact d’une anomalie et les tiennent hors du registre de l’ANEX. Certains dissimulent leur Éveil par peur, d’autres par conviction. Leur indépendance les expose aux poursuites de l’agence."
+      }
+    ],
+    "places": [
+      {
+        "title": "L’Horizon School",
+        "body": "Les bâtiments massifs de l’Horizon School abritent l’académie des Éveillés enregistrés. L’établissement forme les meilleurs agents de Novastella au cours d’un cursus intensif placé sous surveillance constante. Nova Enterprise recrute directement parmi les élèves."
+      },
+      {
+        "title": "Le Dôme Héritage",
+        "body": "Ce dôme secondaire, de dimensions plus modestes, reproduit la vie humaine d’avant la Fermeture. Un ciel projeté surplombe les rues d’époque et des saisons artificielles rythment la vie quotidienne. Certains habitants ignorent qu’ils font eux-mêmes partie de cette reconstitution."
+      },
+      {
+        "title": "La Tour Novasphère",
+        "body": "La portée du signal de Novasphère délimite la ville connectée. Le Hors-Réseau commence là où ce signal s’éteint. Au sommet de la tour, le PDG de Nova prend seul les décisions et diffuse ses notifications à l’ensemble du réseau."
+      },
+      {
+        "title": "L’Anomalie Zéro",
+        "body": "La plus ancienne anomalie recensée se situe hors de la zone habitable, au-delà de la portée du réseau. Aucune expédition officielle ne s’est suffisamment approchée pour la mesurer. Les équipes parties sans autorisation ne sont jamais revenues.\n\nLongtemps considérée comme stable, l’Anomalie Zéro s’est déplacée d’un mètre."
+      },
+      {
+        "title": "L’Union — Tour Nova",
+        "body": "La plus haute tour de Novastella abrite le siège de Nova Enterprise au cœur de l’Union. Les activités de ses étages supérieurs demeurent inconnues. Les anomalies semblent éviter le bâtiment, un phénomène jugé statistiquement impossible."
+      },
+      {
+        "title": "Les Tunnels Gris",
+        "body": "Les Tunnels Gris forment un réseau de galeries sous l’ensemble de Novastella. Les Éveillés clandestins y circulent hors de portée des capteurs de l’ANEX. Seule une partie du réseau a été cartographiée. La sécurité des passages varie selon les secteurs."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Civil Non-Éveillé",
+        "body": "Les civils non éveillés constituent la majorité de la population. L’habitude et la prudence leur permettent de composer au quotidien avec les anomalies comme avec les autres risques urbains. Cette faculté d’adaptation reste difficile à comprendre pour les populations extérieures au dôme.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Éveillé Enregistré ANEX",
+        "body": "Après avoir déclaré les capacités acquises au contact d’une anomalie, les Éveillés enregistrés suivent la formation de l’Horizon School ou sont recrutés directement par l’ANEX. Ils demeurent sous surveillance permanente. Leur liberté dépend de leur disponibilité auprès de l’agence.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Éveillé Clandestin",
+        "body": "Les Éveillés clandestins possèdent les mêmes capacités que les Éveillés enregistrés et les développent sans encadrement. La peur ou les convictions les tiennent à l’écart du registre. Dans une ville où chacun s’efforce de paraître ordinaire, l’ANEX éprouve des difficultés croissantes à les identifier.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Agent de Nova Enterprise",
+        "body": "Les agents de Nova Enterprise disposent de renseignements et de ressources auxquels l’ANEX elle-même n’a pas accès. Leur loyauté envers la corporation peut entrer en conflit avec la sécurité de la population.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Hors-Réseau",
+        "body": "Les Hors-Réseau vivent aux marges du dôme, au-delà du signal de la tour Novasphère. Privés des flux, des Proxys et des notifications, ils n’ont ni historique sur le réseau ni existence administrative.\n\nÀ leur retour vers le centre, les habitants de la ville les surnomment « fantômes ». Le réseau met parfois plusieurs jours à reconnaître leur existence.",
+        "badge": "JOUABLE — RARE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "An 0 · la Fermeture",
+        "body": "Les nanorobots envahissent la surface de Nova. Les dômes se referment définitivement."
+      },
+      {
+        "title": "An 74",
+        "body": "Au fil de son expansion, quartier après quartier, Novastella devient la plus grande ville sous dôme."
+      },
+      {
+        "title": "An 1 953",
+        "body": "La fréquence des anomalies, jusque-là de 12 par an, augmente au point que des dizaines sont désormais actives simultanément. Les Proxys deviennent indispensables."
+      },
+      {
+        "title": "An 1 998",
+        "body": "Face à 47 anomalies actives, les services de l’État sont débordés. Le gouvernement autorise les agences privées à intervenir."
+      },
+      {
+        "title": "An 2 020 — aujourd’hui",
+        "body": "Au-delà de la zone habitable, l’Anomalie Zéro se déplace d’un mètre. Les théories se multiplient, et la signification de ce mouvement reste inconnue."
+      }
+    ]
+  },
+  "triangulum": {
+    "geography": [
+      {
+        "title": "Les Nodes",
+        "body": "Les Nodes sont les zones les plus rares et les plus disputées de Triangulum. La stabilité de leurs lois physiques y a favorisé la concentration des activités politiques et commerciales. Leur surpopulation entretient une pression constante sur ces territoires que défendent ceux qui les contrôlent."
+      },
+      {
+        "title": "L’Alter",
+        "body": "Une gravité inversée permanente règne dans les Alter. Des civilisations entières y vivent à l’envers depuis des siècles. La physiologie des habitants, leur architecture et leur culture se sont adaptées à cette orientation. Le déplacement des zones dégrade désormais leurs conditions de vie."
+      },
+      {
+        "title": "Les Rift",
+        "body": "Les Rift s’étendent au voisinage de micro-trous noirs. Leurs conditions extrêmes les rendent presque inhabitables. Les ressources qui leur sont propres attirent néanmoins les populations les plus téméraires."
+      },
+      {
+        "title": "Les Loop",
+        "body": "La rotation permanente des Loop gouverne toute la vie de leurs habitants. Le mouvement leur est si familier qu’ils peinent à concevoir une existence dans l’immobilité."
+      },
+      {
+        "title": "Les Quasar",
+        "body": "Les trous blancs des Quasar éjectent de la matière, des objets et des êtres venus d’ailleurs. Ces apports imprévisibles alimentent le commerce le plus lucratif de Triangulum.\n\nAu centre du monde, Node Prime, la capitale, reste la seule ville véritablement stable. Dans les régions instables les plus éloignées vivent des créatures du vide, des Inversés et des animas errants."
+      }
+    ],
+    "factions": [
+      {
+        "title": "Le Conseil des Nodes",
+        "body": "Le gouvernement de Node Prime tente de concilier la survie de la population, la liberté des échanges et la préservation des zones. Les failles suscitent chez les conseillers une peur aussi vive que leur désir d’en exploiter les ressources. Ces intérêts divergents se traduisent par des décrets qui se contredisent régulièrement."
+      },
+      {
+        "title": "Les Wanderers",
+        "body": "Les Wanderers parcourent Triangulum sans appartenance territoriale fixe. Certains cherchent l’origine des dérèglements ou une explication à ces phénomènes. D’autres trouvent dans l’errance un but à leur existence. Les zones les plus dangereuses figurent parmi leurs destinations de prédilection."
+      },
+      {
+        "title": "Les Récupérateurs",
+        "body": "Les Récupérateurs extraient les ressources des Rift et recueillent les objets éjectés par les trous blancs des Quasar. Ces activités dangereuses génèrent des profits considérables. Certains se consacrent au négoce de marchandises, d’autres pratiquent le trafic d’êtres vivants."
+      },
+      {
+        "title": "Les Inversés Libres — Uprising",
+        "body": "Après des siècles de marginalisation, une partie des Reverse s’est regroupée au sein d’Uprising. Cette faction terroriste revendique la souveraineté de son territoire dans l’Alter. Ses attaques contre les Nodes et le sabotage de leurs infrastructures conduisent le Conseil à la considérer comme une menace pour leur survie."
+      },
+      {
+        "title": "Les Guides du Chaos",
+        "body": "Ces cartographes et navigateurs possèdent un don pour anticiper le comportement des zones instables. Leurs compétences comptent parmi les plus recherchées et les plus imitées de Triangulum. Toutes les factions sollicitent leurs services sans parvenir à s’en assurer le contrôle."
+      }
+    ],
+    "places": [
+      {
+        "title": "Node Prime",
+        "body": "Node Prime s’étend sur la plus vaste zone stable de Triangulum. Capitale politique et siège du Conseil des Nodes, cette ville surpeuplée concentre de profondes inégalités et les tensions du monde entier. Les passages des Wanderers et le commerce des Récupérateurs entretiennent son effervescence."
+      },
+      {
+        "title": "Rift",
+        "body": "Rift est une zone partiellement habitée où des générations d’ingénieurs ont conçu une architecture adaptée aux distorsions gravitationnelles. L’extraction de ressources introuvables ailleurs y présente des risques à la mesure de leur rareté."
+      },
+      {
+        "title": "Gyréa",
+        "body": "Au cœur des zones de rotation, la ville de Gyréa tourne en permanence sur elle-même. Toute son architecture et sa culture reposent sur ce mouvement. Pour les Gyréens, son arrêt signifierait la fin de leur monde."
+      },
+      {
+        "title": "Le Marché du Vortex",
+        "body": "À l’entrée des Quasar, le Marché du Vortex accueille tout ce que rejettent les trous blancs. Des êtres désorientés s’y retrouvent au milieu d’objets inconnus et de matières aux propriétés inexplicables. La diversité des arrivages et les dangers qui les accompagnent font de ce bazar le marché le plus imprévisible de Triangulum."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain Node",
+        "body": "Les humains nés dans les Nodes possèdent la physiologie la plus proche de celle d’un humain ordinaire sur Triangulum. Cette particularité facilite leurs négociations avec les autres zones et les rend vulnérables lorsque les lois physiques s’écartent de celles de leur milieu natal.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Reverse",
+        "body": "Les Reverse descendent des humains adaptés à la gravité inversée des Alter au fil des générations. La faculté de modifier leur propre gravité leur permet de survivre dans des milieux mortels pour les autres peuples. Leur marginalisation politique est à l’origine du mouvement Uprising.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Vestige",
+        "body": "Les Vestiges émergent des trous blancs des Quasar avec peu ou pas de souvenirs de leur origine. Chacun porte des traces singulières d’une vie étrangère à Triangulum, sous la forme de réflexes ou de mots désignant des choses qui n’existent dans aucune zone.\n\nLes hypothèses vont de la réincarnation au passage involontaire de voyageurs entre les mondes. Les Vestiges eux-mêmes ignorent leur provenance et évitent généralement d’aborder le sujet.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Adapté des Rift",
+        "body": "Des générations d’exposition aux micro-trous noirs ont comprimé et renforcé la structure physique de ces humains. Leur densité leur permet de supporter des pressions intolérables pour les autres peuples. Ils éprouvent un inconfort inhabituel dans les zones stables.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Gyréen",
+        "body": "La rotation perpétuelle de Gyréa a doté ses habitants d’un sens de l’équilibre exceptionnel. Dans les Nodes, ils éprouvent une désorientation complète. Leur corps continue de chercher le mouvement auquel il est adapté.",
+        "badge": "JOUABLE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "1re Transition",
+        "body": "Les six lois physiques se fixent. Les Nodes se stabilisent, le temps oscille dans le Chronal et la gravité s’inverse dans les Alter. Les micro-trous noirs caractérisent les Rift, la rotation permanente marque Gyréa et les trous blancs éjectent de la matière dans les Quasar."
+      },
+      {
+        "title": "12e Transition · Époque des Nodes",
+        "body": "Les échanges se concentrent dans les zones stables. Le Conseil des Nodes y établit son autorité."
+      },
+      {
+        "title": "Hors-période",
+        "body": "Les trous blancs des Quasar rejettent des êtres venus d’ailleurs, les Vestiges. Leur provenance reste inconnue, y compris des Vestiges eux-mêmes."
+      },
+      {
+        "title": "74e Transition · Période des Dérèglements",
+        "body": "Les frontières des zones se déplacent. La répartition des lois physiques cesse de correspondre aux cartes établies."
+      },
+      {
+        "title": "76e Transition — Époque actuelle",
+        "body": "Uprising conteste l’autorité du Conseil des Nodes et revendique la souveraineté de son territoire dans l’Alter."
+      }
+    ]
+  }
+}

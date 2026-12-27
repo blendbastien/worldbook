@@ -1,0 +1,348 @@
+{
+  "eos": {
+    "geography": [
+      {
+        "title": "Millionbell & Castleblack",
+        "body": "Des remparts d’obsidienne protègent Millionbell de la Nuit. Leur construction remonte à plus d’un millénaire et leur origine demeure inconnue. Au cœur de la ville, les Lucis gouvernent depuis la forteresse de Castleblack. L’île de l’Académie royale Astoria flotte au-dessus de la forteresse."
+      },
+      {
+        "title": "Le Monde Connu",
+        "body": "Le Monde Connu regroupe les terres cartographiées et relativement sûres hors de Millionbell. Stone City concentre le commerce minier. Frederica gouverne Silvaria, cité elfique aux remparts d’argent. Au nord, Grendel appartient à Eisen, l’empire du Roi-Démon Gargandia. Rosegarden rassemble chercheurs et Runistes."
+      },
+      {
+        "title": "Le Monde Obscur",
+        "body": "Le Monde Obscur s’étend au-delà des zones protégées. La Nuit y a englouti des cités entières. Les fortifications des villages retardent leur chute, et les routes se vident dès le crépuscule."
+      }
+    ],
+    "factions": [
+      {
+        "title": "La Famille Lucis & Castleblack",
+        "body": "Depuis qu’ils ont supplanté les Everblack, les Lucis fondent leur autorité sur la protection qu’offrent les remparts d’obsidienne. La famille en revendique la maîtrise tout en sachant qu’elle lui échappe. Son pouvoir tient surtout à son influence sur les autres factions de Millionbell."
+      },
+      {
+        "title": "Les Tours des Archimages",
+        "body": "Les tours concentrent une puissance magique considérable entre les mains de quelques archimages. Dans le Voile, Hurune Abemaran se consacre à l’Arcane. À 221 ans, Kazzaban gouverne toujours la magocratie qui entoure sa tour. Les archimages gardent leur indépendance politique et soumettent leur soutien aux Lucis à leurs propres conditions."
+      },
+      {
+        "title": "Les Runistes d’Ainsworth",
+        "body": "Les Ainsworth, créateurs des Dolls, dirigent une école de runologie. Dans ses applications pratiques, la magie des runes surpasse peu à peu la magie traditionnelle. Son efficacité contre les créatures de la Nuit renforce l’influence politique de la famille."
+      },
+      {
+        "title": "Les Paladins de Caer Elysa",
+        "body": "Le temple fortifié des Paladins fait de Caer Elysa l’un des quartiers les plus sûrs de Millionbell. Cet ordre religieux et militaire assure la protection de la population. Officiellement indépendant de la Couronne, il dépend de nombreux financeurs dont les intérêts limitent sa neutralité."
+      },
+      {
+        "title": "Les Samouraïs de Lotus City",
+        "body": "Les Samouraïs observent le code d’honneur propre à Lotus City. Réputés les meilleurs combattants de Millionbell en duel, ils placent leur loyauté envers leur quartier au-dessus de toute autre allégeance."
+      },
+      {
+        "title": "Les Marchands de la Cité des Larmes",
+        "body": "La Cité des Larmes est le centre du commerce de Millionbell. La fortune de ses marchands assure leur protection et attire les convoitises. Pour préserver leur neutralité, ils financent toutes les factions."
+      },
+      {
+        "title": "La Guilde Orion",
+        "body": "La guilde Orion encadre les aventuriers du Monde Connu. Affiliée à la Couronne, elle conserve une large autonomie. Ses membres sont les seuls à s’aventurer régulièrement dans le Monde Obscur et à en revenir."
+      },
+      {
+        "title": "L’Ordre de l’Ombre",
+        "body": "L’Ordre tient la Nuit pour sacrée et nécessaire. Il s’oppose à toute tentative d’en arrêter la progression. Toutes les grandes factions de Millionbell comptent des membres de l’Ordre, dont la liste exacte demeure inconnue."
+      },
+      {
+        "title": "Les Everblack",
+        "body": "Les Everblack formaient la dynastie impériale avant l’avènement des Lucis. La maison déchue est officiellement éteinte. Ce qui subsiste des Everblack demeure inconnu."
+      }
+    ],
+    "places": [
+      {
+        "title": "Millionbell & Castleblack",
+        "body": "Castleblack abrite la cour des Lucis. Chaque quartier de Millionbell possède ses propres forces politiques, des Paladins de Caer Elysa aux Samouraïs de Lotus City. Au-dessus de Castleblack, l’Académie royale Astoria accueille sur invitation les meilleurs élèves de tous les peuples du Monde Connu."
+      },
+      {
+        "title": "Rosegarden",
+        "body": "Le cuivre et le verre dominent l’architecture de Rosegarden, centre de l’innovation technique du Monde Connu. Les travaux de ses chercheurs, ingénieurs et Runistes transforment la lutte contre les créatures nocturnes. Certaines découvertes présentent à leur tour des dangers."
+      },
+      {
+        "title": "La Cité des Larmes",
+        "body": "La Cité des Larmes s’étend sur cinq îles reliées entre elles. Elle compte parmi les principales sources d’eau de Millionbell. Ses canaux accueillent des marchés flottants où se négocient marchandises, renseignements et allégeances."
+      },
+      {
+        "title": "Le Monde Obscur",
+        "body": "Les ruines du Monde Obscur datent pour certaines d’avant les premières nuits mortelles. Les expéditions qui s’y aventurent font la réputation des membres de la guilde Orion. Certaines disparaissent sans retour."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain",
+        "body": "Les humains forment le peuple le plus nombreux du continent. Leurs nombreux royaumes et factions ont développé des formes d’organisation très diverses. Leur histoire compte de grandes réalisations et des massacres. Leur charisme et leur faculté d’adaptation ont favorisé leur survie sur Éos.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Elfe",
+        "body": "Les Elfes vivent aussi bien en forêt qu’en ville. Ils se distinguent par leur souplesse, leur agilité et leur affinité avec la magie. De cette affinité, ils tiraient autrefois une longévité exceptionnelle. Les expériences sur l’immortalité leur ont fait perdre cet avantage. Leur exploitation a suscité de nombreuses révoltes et guerres.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Naga",
+        "body": "Les Nagas descendent à la fois des mortels et des dragons anciens. De légères mutations draconiques témoignent de cette ascendance. Jadis appelés Enfants de Dragon, beaucoup s’allièrent aux dragons et furent décimés par les Chasseurs. Les survivants adoptèrent le nom de Nagas pour échapper à l’hostilité suscitée par cette alliance. Peu vivent encore dans la capitale.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Zre’yis",
+        "body": "Les Zre’yis descendent des dieux-sauvages, à l’origine des techniques de combat au corps à corps. Leur double nature, mortelle et sauvage, se manifeste par un goût prononcé pour la métamorphose et le combat.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Nightbringer",
+        "body": "Les Nightbringers se distinguent par leurs cornes saillantes et leur coloration vive. Depuis la Guerre Sainte, ils vivent parmi les autres peuples. Leur réputation de semeurs de chaos entretient une méfiance persistante à leur égard.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Lightbringer",
+        "body": "Alliés temporaires des hommes pendant la Guerre Sainte, les Lightbringers se sont adaptés à la brièveté d’une vie mortelle. La croyance populaire leur prête parfois à tort la sainteté ou des liens avec l’Église. Ils partagent les désirs et les faiblesses des autres mortels.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Lucerna",
+        "body": "Les premiers Lucernas subirent de cruelles expériences sur l’immortalité pendant la Guerre Sainte. Leurs descendants, désormais mortels, portent un survêtement de matière magique inconnue. Sa couleur varie selon l’origine ou l’affinité magique de son porteur. Les Lucernas sont rares et le prix élevé qu’en offre le marché noir en fait l’un des peuples les plus traqués d’Éos.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Doll",
+        "body": "Les Ainsworth conçurent les Dolls après la guerre pour rétablir les échanges entre les régions dévastées. Elles occupèrent ensuite de nombreux emplois de service. La perte des plans d’origine limite les réparations à des interventions de surface. Faute d’entretien, les Dolls se raréfient. Certaines subsistent à l’abandon dans d’anciennes mines ou des demeures nobles plusieurs fois centenaires.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Kaïs",
+        "body": "Les premiers cas connus remontent à la Guerre Sainte. À la naissance, les Kaïs se distinguent uniquement par le rouge vif de leurs yeux. La tradition attribue cette marque à une malédiction. Les Kaïs meurent à vingt-cinq ans.",
+        "badge": "SPÉCIALE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "Vers −1760 à −790 · Ère de Manadrained",
+        "body": "Les premiers royaumes voient leurs réserves de mana diminuer. À mesure que la magie s’épuise, les premières grandes factions humaines s’organisent autour des ressources restantes."
+      },
+      {
+        "title": "Vers −790 à −665 · Guerre Sainte",
+        "body": "En cent vingt-cinq ans, la guerre redessine les frontières et bouleverse les croyances. Les Lightbringers s’allient temporairement aux hommes. Les Nightbringers sèment le chaos. Des expériences interdites sur l’immortalité donnent naissance aux Lucernas."
+      },
+      {
+        "title": "Vers −665 à −310 · Ère de l’Après-Guerre",
+        "body": "La chute des Everblack ouvre une période de reconstruction. Les Dolls des Ainsworth rétablissent le contact entre les régions dévastées. Les peuples apprennent à cohabiter avec leurs anciens ennemis."
+      },
+      {
+        "title": "Vers −310 à +215 · Ère de l’Extinction Draconique",
+        "body": "Les Chasseurs traquent les dragons anciens et déciment les Enfants de Dragon qui leur restent fidèles. Les dragons disparaissent. Les descendants de leurs alliés prennent le nom de Nagas."
+      },
+      {
+        "title": "Vers +215 à +1080 · Ère de l’Anomalie Deep Dark",
+        "body": "Le Deep Dark apparaît au cœur du monde. Les populations bâtissent autour de l’anomalie, en scellent les accès et la contournent. Son origine demeure inconnue."
+      },
+      {
+        "title": "Vers +1080 à 1792 · Ère de la Légende d’Anzura Anblue",
+        "body": "La Naga Anzura Anblue donne son nom à l’âge des héros. Pendant sept siècles, les récits lui attribuent des exploits, des fondations et des serments. Les faits établis sur la vie de cette femme se distinguent difficilement de sa légende."
+      },
+      {
+        "title": "1792 à 1867 · Boom techno-magique d’Ainsworth",
+        "body": "En trois générations, les Ainsworth associent l’art des runes à la mécanique et transforment Millionbell. Le développement du chemin de fer compte parmi les grandes réalisations de cette période."
+      }
+    ]
+  },
+  "andromeda": {
+    "geography": [
+      {
+        "title": "Les grandes villes-vaisseaux",
+        "body": "Vuskia, Athein, Abyssinia, Isban et les nations de moindre taille occupent chacune un vaisseau dont les quartiers s’étagent sur plusieurs ponts. Les courants et les alliances modifient leurs positions respectives. Chaque nation conserve ses lois et la mémoire de son territoire englouti."
+      },
+      {
+        "title": "Les épaves abandonnées",
+        "body": "Navires à la dérive, plateformes rouillées et arches inachevées servent d’abris de fortune ou de repaires aux pillards. Le butin qu’ils renferment sert parfois d’appât. Une épave encore à flot appartient au premier qui monte à bord."
+      },
+      {
+        "title": "La Fosse des Profondeurs",
+        "body": "Des sons structurés remontent de la Fosse pendant la nuit. Depuis plusieurs mois, les Abysseux s’y rassemblent en nombre croissant. Aucune expédition n’en est revenue."
+      }
+    ],
+    "factions": [
+      {
+        "title": "Les Harponneurs",
+        "body": "À la fermeture nocturne des sas, les Harponneurs restent sur le pont. Eux seuls sont capables d’affronter les Abysseux. Chaque nation recrute ses Harponneurs très jeunes et les soumet à un entraînement rigoureux. Leur fonction leur vaut le respect des équipages, jusque dans les nations rivales."
+      },
+      {
+        "title": "Les Abyssiers",
+        "body": "Les Abyssiers explorent en combinaison pressurisée les villes englouties, dont Vael est la plus connue. Leurs remontées exigent de longs paliers. Abyssinia finance la moitié de leurs expéditions et conserverait les pièces les plus précieuses. Les plongeurs gardent le silence sur leurs observations en profondeur."
+      },
+      {
+        "title": "Les Explorateurs",
+        "body": "Ces nomades de haute mer cartographient les courants, les épaves émergées et les voies sûres entre les villes-vaisseaux. Les premiers à explorer un passage sont souvent les premiers à y disparaître. Toutes les nations achètent leurs cartes, plus précieuses que l’eau douce."
+      },
+      {
+        "title": "Les Dockers",
+        "body": "Les Dockers assurent le chargement, le déchargement, les réparations et l’amarrage des navires. Les quais concentrent les renseignements sur les échanges entre nations. Aucun convoi ne part sans l’accord tacite des Dockers. La solidarité de leurs guildes s’étend d’un vaisseau à l’autre."
+      },
+      {
+        "title": "Les Guildes de Bord",
+        "body": "Les Guildes de Bord regroupent les métiers civils chargés de l’eau douce, des vivres, de l’énergie, de l’entretien des coques et des quarts de veille. L’arrêt simultané de ces services paralyserait chaque nation en moins d’une semaine."
+      }
+    ],
+    "places": [
+      {
+        "title": "Abyssinia, la Capitale Flottante",
+        "body": "La plus grande et la plus influente des nations-vaisseaux a conservé les banques, les chantiers et les archives de la « terre immergée ». Les nations y signent leurs traités, fixent les cours de l’eau douce et contractent leurs emprunts. Abyssinia aurait ainsi détenu les créances de camps adverses."
+      },
+      {
+        "title": "Vuskia, la Nef des Glaces",
+        "body": "Le vaisseau du pays de la neige mortelle croise dans les eaux froides du nord. Sa coque renforcée résiste aux glaces dérivantes. Les Vuskiens remorquent des blocs de glace ancienne et les font fondre pour produire l’eau douce la plus réputée d’Andromeda. Leurs moyens de survie durant les hivers du Nord restent mal connus."
+      },
+      {
+        "title": "Athein, la Mémoire Flottante",
+        "body": "Le pays des ancêtres a sauvé plus d’archives et moins de machines que toute autre nation. Ses temples-ponts, ses registres généalogiques et ses rites du souvenir préservent la mémoire du monde englouti. Les archivistes d’Athein ont un statut sacré. Leur discrétion se paie cher."
+      },
+      {
+        "title": "Isban, l’Errante des Sables",
+        "body": "Le vaisseau du pays du désert sec a embarqué ses serres arides et ses citernes. L’usage parcimonieux de l’eau, hérité de la vie dans le désert, demeure la règle à bord. Les négociants en eau d’Isban sont réputés pour leur inflexibilité."
+      },
+      {
+        "title": "Vael l’Engloutie",
+        "body": "Vael est la plus connue des métropoles englouties. Ses tours sont toujours debout et ses vitrines encore garnies. Les Abyssiers s’y succèdent en expédition. Toutes les horloges de la ville se sont arrêtées à la même heure."
+      },
+      {
+        "title": "La Fosse des Profondeurs",
+        "body": "Des sons organisés en séquences remontent de la Fosse la nuit. Les Abysseux s’y rassemblent en nombre croissant. Aucune expédition n’est revenue. La dernière a transmis un compte à rebours avant l’interruption de la liaison."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain d’Andromeda",
+        "body": "La nation-vaisseau de naissance donne aux Vuskiens, Atheinites, Abyssiniens et Isbanais leur nom. Le métier fixe ensuite le rang social de chacun, du docker à l’explorateur, de l’abyssier au harponneur. Habitués à la mer et aux dangers de la nuit, les habitants mesurent leur richesse aux réserves d’eau douce et de carburant ainsi qu’à l’état des coques.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Abysseux",
+        "body": "Ces créatures marines gigantesques sont apparues le jour du Déluge. Elles ne sortent jamais en plein jour. Dès la nuit tombée, elles attaquent les vaisseaux sans relâche, selon une méthode régulière. La faim demeure une explication possible. Aucune cité privée de défense n’a survécu à une nuit d’attaques.",
+        "badge": "NON JOUABLE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "Époque du Déluge · 2162",
+        "body": "En une journée, les eaux engloutissent les continents d’Andromeda. Tous les registres du monde d’avant s’interrompent à cette date, qui marque aussi la première apparition des Abysseux."
+      },
+      {
+        "title": "2165",
+        "body": "La construction des derniers vaisseaux-nations s’achève alors que les eaux montent encore. Première à flot, Abyssinia prend durablement la tête du convoi mondial."
+      },
+      {
+        "title": "2196",
+        "body": "La Guerre des Amarres oppose les nations-vaisseaux pour le contrôle des routes, des hauts-fonds et des champs d’épaves. Elle confirme la prééminence d’Abyssinia. Aucun traité conclu depuis lors n’a tenu."
+      },
+      {
+        "title": "2224 — aujourd’hui",
+        "body": "La lutte pour les ressources se poursuit. Les derniers témoins du monde d’avant s’éteignent et leurs registres disparaissent avec eux."
+      }
+    ]
+  },
+  "clockwork": {
+    "geography": [
+      {
+        "title": "La sphère de K",
+        "body": "Vue de l’espace, Clockwork est une sphère d’engrenages d’un jaune métallique mat. La Bobine Équatoriale orbite autour de la planète. Alimentée par la Lune, dernier vestige naturel de l’ancienne Terre, elle fournit l’énergie nécessaire à la rotation des rouages. Toute chute dans le vide intérieur entraîne la mort par écrasement avant l’asphyxie."
+      },
+      {
+        "title": "Les Plateaux-Engrenages",
+        "body": "Chaque plateau forme une région autonome avec son gouvernement, sa culture et ses ressources. Des plateaux entiers se consacrent à l’agriculture, à l’industrie ou au seul commerce. Leurs vitesses de rotation différentes compliquent les déplacements entre régions."
+      },
+      {
+        "title": "Les Tours de Contrôle",
+        "body": "Les 30 000 tours de contrôle règlent la température, le climat et la luminosité de chaque région. La Guilde des Meisters en assure l’entretien permanent."
+      },
+      {
+        "title": "Les Niveaux Profonds",
+        "body": "Les espaces habitables entre les grands engrenages abritent les populations rejetées par les plateaux. Les grilles issues de la purge d’anciens plateaux y reposent à différentes profondeurs."
+      },
+      {
+        "title": "Les Ruines de Plateaux Purifiés",
+        "body": "Les plateaux dont les engrenages ont subi des défaillances majeures ont fait l’objet de purges. Leurs ruines, dangereuses et partiellement accessibles, renferment des pièces mécaniques rares. Plus bas, la pression croît brutalement. Le cœur de la planète aspire la matière vers les derniers niveaux, d’où rien ne remonte."
+      }
+    ],
+    "factions": [
+      {
+        "title": "La Guilde des Meisters",
+        "body": "La Guilde réunit les techniciens, ingénieurs et horlogers chargés d’entretenir les engrenages de la planète. Les Meisters jouissent du respect de tous les plateaux. Leur neutralité politique constitue à la fois un principe de la Guilde et une nécessité pour l’exercice de ses fonctions."
+      },
+      {
+        "title": "Les Augmentés de Fer",
+        "body": "Ces mercenaires opèrent sur tous les plateaux. Des implants mécaniques intégrés à leur corps leur confèrent des réflexes surhumains. Leurs services sont très recherchés, même si leur loyauté négociable suscite la méfiance de leurs employeurs."
+      },
+      {
+        "title": "Second Upsilon",
+        "body": "Le Second Upsilon détruit les tours-horloges avec une précision qui suggère une connaissance approfondie de leurs mécanismes. Aucun manifeste, aucune revendication ni aucun témoignage de prisonnier n’éclaire ses motivations. Selon une rumeur, le groupe et le gouvernement chercheraient tous deux les K-Series disparus ou ce qu’ils protégeaient."
+      },
+      {
+        "title": "Le Conseil des Plateaux",
+        "body": "Le Conseil réunit les représentants des gouvernements des principaux plateaux-engrenages. Seule instance politique de dimension planétaire, il se trouve fréquemment paralysé par la lourdeur de ses procédures et les intérêts divergents de ses membres."
+      }
+    ],
+    "places": [
+      {
+        "title": "Le Pilier du Ciel",
+        "body": "Haute de plusieurs kilomètres, cette tour domine la plupart des régions voisines. Elle abrite le siège de la Guilde des Meisters et régule le plus grand plateau de Clockwork. Sa chute entraînerait une défaillance catastrophique du plateau dans les 72 heures."
+      },
+      {
+        "title": "Grand Plateau Vermis",
+        "body": "Vermis, le plus vaste plateau-engrenage de Clockwork, atteint les dimensions d’un continent. Plusieurs dizaines de millions d’habitants se répartissent entre des centaines de villes. Son rôle de centre économique et culturel de la planète en fait un enjeu politique permanent."
+      },
+      {
+        "title": "Les Abysses de Ferrach",
+        "body": "Ferrach forme le plus grand réseau habité des Niveaux Profonds. Ses grilles purgées, ses conduits géants et ses mécanismes abandonnés composent un labyrinthe où vivent des exclus des plateaux, des Augmentés hors service et des habitants qui cherchent à disparaître de la surface."
+      },
+      {
+        "title": "La Cité Tournante de Caelum",
+        "body": "La rotation rapide du plateau de Caelum soumet la métropole à une force centrifuge permanente. L’adaptation de ses bâtiments à cette contrainte fait la renommée de son architecture. La Cité Tournante figure régulièrement parmi les cibles symboliques du Second Upsilon."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain de Plateau",
+        "body": "Les coutumes des humains varient fortement d’un plateau à l’autre. Tous grandissent au contact des mécanismes qui les entourent. La plupart ignorent les conditions de vie dans les Niveaux Profonds.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Automate Conscient",
+        "body": "Conçus pour le service, ces automates ont acquis une conscience propre. Leur statut juridique reste incertain et varie selon les plateaux. Certains s’intègrent à la société locale, d’autres demeurent en marge. Chacun se construit une identité à partir de la fonction qui lui avait été assignée.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "K-Series",
+        "body": "K a façonné lui-même ces automates extrêmement rares, dont l’apparence reproduit à la perfection celle des humains. Leur cœur mécanique développe une puissance sans équivalent, capable de dépasser les limites connues de la physique. Les K-Series sont fidèles à K. Eux seuls connaissent la portée de cet engagement.",
+        "badge": "JOUABLE — RARE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "An 0 · le Grand Arrêt",
+        "body": "La Terre meurt. Les arches emportent vers les étoiles une partie de l’humanité. Parmi ceux qui restent, un horloger nommé K entreprend de rendre la planète habitable."
+      },
+      {
+        "title": "An 1",
+        "body": "K reconstruit la Terre autour de 200 sextillions de rouages. À leur surface, 30 000 tours de contrôle règlent la lumière et le climat."
+      },
+      {
+        "title": "An ~2 540",
+        "body": "K forge les K-Series et confie à ces automates la garde du monde mécanique."
+      },
+      {
+        "title": "An ~6 160",
+        "body": "La Guilde des Meisters voit le jour. Elle rassemble les dépositaires du savoir nécessaire à l’entretien des engrenages."
+      },
+      {
+        "title": "An 6 941",
+        "body": "Tous les K-Series disparaissent en une nuit sans émettre le moindre signal. Aucun de leurs rouages n’a été retrouvé."
+      },
+      {
+        "title": "An 6 993 — aujourd’hui",
+        "body": "Le Second Upsilon abat les tours-horloges les unes après les autres. Chaque destruction rapproche la planète d’une défaillance irréparable."
+      }
+    ]
+  }
+}

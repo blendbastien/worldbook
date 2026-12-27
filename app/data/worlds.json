@@ -1,0 +1,146 @@
+{
+  "eos": {
+    "name": "Éos", "accent": "#f8cd85", "motif": "La Nuit mortelle",
+    "hook": "Les remparts d’obsidienne de Millionbell repoussent la Nuit. Ils existaient déjà lorsque les premières créatures sont apparues.",
+    "title": "Le jour et la Nuit", "issue": "La Couronne et le Monde Obscur",
+    "overview": [
+      "Sur Éos, la durée de la nuit augmente en été et diminue en hiver. Cette inversion saisonnière reste inexpliquée. Chaque soir, des créatures émergent des ombres. La corruption qu’elles transmettent peut défigurer leurs victimes ou les tuer.",
+      "Le crépuscule marque la fin des déplacements ordinaires en dehors des zones protégées. Dans le Monde Connu, le maintien des routes dépend des villages fortifiés qui offrent un abri entre deux étapes.",
+      "Millionbell est la seule ville entièrement à l’abri de la Nuit. Ses remparts d’obsidienne ont plus de mille ans. Leur origine demeure inconnue, tout comme la raison de leur édification à une époque où la nuit était encore sans danger."
+    ],
+    "context": [
+      "En 1867, la famille Lucis gouverne depuis Castleblack, au cœur de Millionbell. L’autorité de la Couronne reste contestée en dehors des murs. Dans la capitale, elle repose en partie sur les alliances nouées avec les tours des archimages, les Runistes d’Ainsworth et les ordres armés.",
+      "Depuis 1792, les recherches d’Ainsworth accélèrent le développement du rail et des techniques runiques. Les usages de la magie évoluent à mesure que ces innovations se diffusent.",
+      "Le Monde Obscur progresse aux dépens des villages fortifiés. La guilde Orion organise des expéditions au-delà des zones sûres. L’Ordre de l’Ombre, qui attribue à la Nuit un caractère sacré, s’oppose aux tentatives de contenir son avancée."
+    ],
+    "links": ["places/0","factions/6","timeline/6"]
+  },
+  "andromeda": {
+    "name": "Andromeda", "accent": "#75e1e4", "motif": "Les nations-vaisseaux",
+    "hook": "Le Déluge de 2162 a englouti les continents. Les nations qui ont survécu portent encore leurs anciens noms à la proue de leurs villes.",
+    "title": "Une civilisation à flot", "issue": "Le contrôle des eaux",
+    "overview": [
+      "Après des siècles d’industrialisation, la montée des eaux a submergé les continents d’Andromeda. La majorité de la population a péri pendant le Déluge. Les dernières grandes puissances ont mis en commun leurs ressources industrielles pour construire des vaisseaux capables d’abriter des villes entières.",
+      "Vuskia, Athein, Abyssinia et Isban ont donné leur nom aux bâtiments qui ont recueilli leurs populations. Sur les ponts superposés de chaque nation-vaisseau se maintiennent des lois, des métiers et des traditions hérités des territoires disparus.",
+      "Deux générations après le Déluge, la navigation cesse toujours à la tombée de la nuit. Les sas se ferment et les Harponneurs assurent la défense des ponts contre les Abysseux."
+    ],
+    "context": [
+      "En 2224, les droits de passage et l’accès aux champs d’épaves restent disputés. La distribution d’eau douce, le ravitaillement en carburant et l’entretien des coques déterminent la capacité de chaque nation à conserver son autonomie.",
+      "Abyssinia occupe une position dominante grâce à ses banques et à ses chantiers. Elle finance la moitié des expéditions des Abyssiers. À Vael, les plongeurs ont retrouvé des rues intactes et des horloges arrêtées à la même heure.",
+      "Dans la Fosse des Profondeurs, des rassemblements d’Abysseux de plus en plus importants coïncident avec des émissions sonores structurées. La dernière expédition a transmis un compte à rebours avant l’interruption du signal."
+    ],
+    "links": ["places/4","factions/1","places/5"]
+  },
+  "clockwork": {
+    "name": "Clockwork", "accent": "#ffb479", "motif": "La Terre mécanique",
+    "hook": "La rotation des plateaux de Clockwork modifie la position relative de villes entières. Trente mille tours en régulent les conditions de vie.",
+    "title": "La reconstruction de la Terre", "issue": "Les tours de contrôle",
+    "overview": [
+      "L’épuisement des ressources de la Terre, l’extinction de son noyau et la dégradation de son atmosphère ont conduit au Grand Arrêt. Les arches spatiales ont emporté une partie de la population. Les habitants restés sur Terre ont survécu grâce aux travaux d’un horloger nommé K.",
+      "K a remplacé le noyau, les océans et les continents par un ensemble de rouages imbriqués. Leur nombre est estimé à plus de deux cents sextillions. Les plus grands forment des plateaux de la taille d’un continent, sur lesquels se sont développées les villes actuelles.",
+      "La Bobine Équatoriale tire son énergie de la Lune. Les tours de contrôle règlent la température, la lumière et les saisons. Des trains cylindriques et des avions assurent les liaisons entre les plateaux."
+    ],
+    "context": [
+      "La Guilde des Meisters assure l’entretien du mécanisme planétaire. Le Pilier du Ciel, sa tour principale, régule le Grand Plateau Vermis. La perte de cette tour provoquerait une défaillance majeure du plateau dans les soixante-douze heures.",
+      "Les K-Series, automates d’apparence humaine conçus par K pour garder son ouvrage, ont disparu en une seule nuit en l’an 6 941. Aucun de leurs composants n’a été retrouvé.",
+      "En l’an 6 993, Second Upsilon détruit les tours de contrôle les unes après les autres. La précision des attaques indique une connaissance approfondie des mécanismes. Aucun lien avec la disparition des K-Series n’a été établi."
+    ],
+    "links": ["places/3","places/0","factions/2"]
+  },
+  "cordelia": {
+    "name": "Cordelia", "accent": "#96e7b4", "motif": "Les forêts de lumière",
+    "hook": "À Sylvaris, les branches d’un seul arbre millénaire portent la plus grande ville de Cordelia.",
+    "title": "Les habitats de la canopée", "issue": "Les séquelles de la Guerre des Sphères",
+    "overview": [
+      "Les forêts de Cordelia se distinguent par la hauteur de leurs arbres et la bioluminescence permanente de leur végétation. Dans les plaines, la couleur des rivières varie au fil des saisons.",
+      "Les druides ont établi leurs villages dans les branches des arbres les plus anciens. Des siècles de croissance guidée ont donné aux passerelles végétales une résistance comparable à celle de la pierre. À Sylvaris, marchés, habitations et bibliothèques occupent les ramifications d’un seul arbre.",
+      "La magie intervient dans la préparation du pain, les soins courants et la floraison hivernale des jardins. Les échanges entre villages s’organisent autour des marchés saisonniers et du réseau des Porteurs de Lumière."
+    ],
+    "context": [
+      "La Guerre des Sphères a pris fin avec la Grande Accalmie. Les informations disponibles sur le conflit restent fragmentaires. Parmi ses conséquences durables figurent des malédictions, des créatures corrompues et des artefacts enfouis sous les racines.",
+      "La plupart des habitants vivent à distance des terres affectées. Dans les Lisières Tachées, le noircissement de la végétation et la réapparition de reliques signalent la persistance de la corruption.",
+      "À Vorn, une émergence a entraîné l’évacuation d’un village entier il y a trois générations. Les Veilleurs de l’Aube maintiennent le périmètre autour de la zone."
+    ],
+    "links": ["places/0","factions/2","places/3"]
+  },
+  "eryndor": {
+    "name": "Eryndor", "accent": "#ff878e", "motif": "La nuit permanente",
+    "hook": "La Lune Rouge demeure visible depuis que le Voile des Cendres a privé Eryndor de lumière solaire.",
+    "title": "Le Grand Silence", "issue": "Les Treize Cités du Sang",
+    "overview": [
+      "Le Rituel du Grand Silence a dispersé dans l’atmosphère d’Eryndor des cendres magiques qui bloquent la lumière du soleil. Présenté à la population comme un accident, le phénomène avait été préparé par un conclave de seigneurs vampires.",
+      "La disparition du jour a permis aux vampires d’occuper la surface en permanence. Les Treize Cités du Sang se sont constituées sous l’autorité de leurs seigneurs respectifs. La magie du sang y intervient dans les échanges, les serments et la construction.",
+      "Les plus anciens écrits mentionnent déjà la Lune Rouge. Sa présence est devenue permanente après la formation du Voile. La nature de son influence sur les vampires demeure incertaine."
+    ],
+    "context": [
+      "En l’an 1 987 de la Nuit, les conflits entre les cités portent sur le territoire, le contrôle des populations humaines et le prestige des seigneurs. Les humains ont profité de ces rivalités pour agrandir les sous-cités creusées dans la roche.",
+      "Les Terres Grises s’étendent entre les deux réseaux urbains. Elles abritent notamment des Nightcrawlers, humains qui ont survécu à une morsure vampirique sans se transformer et qui absorbent involontairement la vitalité d’autrui par contact prolongé.",
+      "Une faction vampirique minoritaire, les Rénégats de l’Aube, considère la Lune Rouge comme une entrave à l’évolution de son espèce. Cette interprétation est rejetée par la Noblesse du Silence."
+    ],
+    "links": ["origins/3","places/3","places/2"]
+  },
+  "hyperion": {
+    "name": "Hyperion", "accent": "#a7ceff", "motif": "Les îles suspendues",
+    "hook": "Au-dessus de la Mer de Nuages, les fragments de la croûte d’Hyperion forment des milliers d’îles, de la taille d’un jardin à celle d’un continent.",
+    "title": "L’Ascension", "issue": "Le Couloir Ascendant",
+    "overview": [
+      "Lors de l’Ascension, la concentration gravitationnelle du noyau a fragmenté la croûte d’Hyperion. Les terres se sont élevées et demeurent en suspension dans une atmosphère dense. Les courants aériens déterminent la dérive des îles et le tracé des routes commerciales.",
+      "Celesmond, Aubevent, Hautecime, Orvalon et Griseciel forment les cinq îles-couronnes. Leurs gouvernements se disputent le contrôle des ressources et des voies de navigation. Les Nomades du Vent vivent sur les Îles Errantes.",
+      "La Mer de Nuages marque la frontière inférieure du monde habité. Sous certaines formations denses, l’attraction du noyau devient telle qu’aucun équipage ayant franchi la Limite n’est revenu."
+    ],
+    "context": [
+      "Des courants ascendants anormaux ont été signalés en l’an 1 590. Le Couloir Ascendant transporte vers les îles des objets d’origine inconnue et des matières aux propriétés inhabituelles.",
+      "Les Lève-Voile entretiennent des postes d’observation au Bord et récupèrent une partie de ces objets. Leur circulation alimente un marché clandestin. Des signaux structurés ont également été détectés dans le Couloir. Leur provenance reste indéterminée.",
+      "Les Conseils Royaux restreignent la diffusion des informations relatives aux régions situées sous la Mer de Nuages. En l’an 1 602, la maîtrise des technologies gravitationnelles constitue un enjeu majeur pour les puissances insulaires."
+    ],
+    "links": ["places/3","places/2","factions/3"]
+  },
+  "inertia": {
+    "name": "Inertia", "accent": "#c3a3ff", "motif": "La station intergalactique",
+    "hook": "Plus de trois cent quarante nationalités se côtoient sur Inertia, l’un des principaux carrefours commerciaux du réseau intergalactique.",
+    "title": "La station et ses corridors", "issue": "Les perturbations du réseau",
+    "overview": [
+      "La construction de la station Inertia précède la guerre contre les forces du Chaos. Ses agrandissements successifs en ont fait un centre de transit pour les populations, les marchandises et les technologies de nombreuses galaxies.",
+      "Le registre de la station fait état de 12,4 millions d’habitants et de 1 847 langues recensées. Les marchandises transitent entre les centres industriels et les mondes producteurs de ressources rares. Les Sans Noms, organisation légendaire, auraient également des activités dans de nombreuses régions de la galaxie.",
+      "L’Interastral Barrier Corporation, ou IBC, négocie des accords entre les civilisations et intervient dans les conflits qui les opposent à la Légion du Chaos. Elle agit sous la protection de l’Aion de la Préservation."
+    ],
+    "context": [
+      "Les trous de ver éphémères qui permettent des traversées clandestines entre systèmes et galaxies se raréfient. Les Corridors dorés concentrent un trafic important, avec un pic enregistré de trois convois par heure en direction de l’Anneau II.",
+      "Les rumeurs de crise économique et de forte croissance démographique sur Inertia restent difficiles à vérifier. L’apparition d’anomalies dans plusieurs régions de la galaxie remonte à l’an 44 780 du calendrier A.S. Des témoignages non confirmés font état d’une interruption des communications avec Lushaka, une planète océanique. La situation de sa population reste inconnue.",
+      "Au cycle 44 792, la Grande Penseuse développe la théorie du Couloir de Verre Imaginaire. Ses travaux portent sur les déplacements entre systèmes et galaxies sans les restrictions actuelles."
+    ],
+    "links": ["places/1","factions/0","places/0"]
+  },
+  "nova": {
+    "name": "Nova", "accent": "#fe9edb", "motif": "Les cités sous dôme",
+    "hook": "Les dômes de Nova protègent les habitants des nuées de nanorobots. À Novastella, des anomalies se forment jusque dans les immeubles résidentiels.",
+    "title": "La Fermeture", "issue": "Les anomalies de Novastella",
+    "overview": [
+      "À la surface de Nova, des nuées de nanorobots autonomes décomposent en quelques minutes toute matière organique exposée. Leur origine, leur programmation et leur fonction initiale restent inconnues.",
+      "Depuis la Fermeture, la population humaine vit dans des cités abritées sous des dômes. La plus vaste, Novastella, se caractérise par la densité de ses quartiers et la hauteur de ses constructions.",
+      "La tour Novasphère assure la couverture du réseau de Novastella. L’accès aux communications et la reconnaissance administrative des habitants dépendent de sa portée. Aux marges du dôme vivent les Hors-Réseau, dont les identités échappent aux registres de la ville."
+    ],
+    "context": [
+      "À Novastella, des distorsions de la réalité apparaissent aussi bien dans les espaces publics que dans les fondations des bâtiments. Le terme « Néantres » désigne à la fois ces anomalies et les entités qui en émergent.",
+      "L’ANEX a longtemps assuré seule les interventions. La multiplication des incidents a conduit le gouvernement à accorder des licences aux agences privées et aux groupes indépendants. Pendant les opérations, les Proxys maintiennent les communications entre les équipes et l’extérieur.",
+      "En l’an 2 020, un déplacement d’un mètre a été relevé pour l’Anomalie Zéro. Située au-delà de la zone habitable, la plus ancienne anomalie recensée était jusque-là considérée comme immobile. La cause du déplacement reste inconnue."
+    ],
+    "links": ["factions/2","places/2","places/3"]
+  },
+  "triangulum": {
+    "name": "Triangulum", "accent": "#ffb399", "motif": "Les six zones physiques",
+    "hook": "À Triangulum, les lois de la gravité et l’écoulement du temps dépendent du territoire. Les frontières de ces zones ont commencé à se déplacer.",
+    "title": "La répartition des zones", "issue": "La migration des frontières",
+    "overview": [
+      "Depuis la première Transition, six régimes physiques coexistent à Triangulum. Les Nodes présentent des conditions stables et concentrent les principaux centres politiques et commerciaux. Dans le Chronal, le temps suit un cycle d’oscillations.",
+      "Les Alter se caractérisent par une gravité inversée. Les Loop sont en rotation permanente. La ville de Gyréa illustre les adaptations architecturales à ce mouvement. Dans les Rift, des communautés se sont établies à proximité de micro-trous noirs.",
+      "Les trous blancs des Quasar éjectent de la matière, des objets et parfois des êtres presque entièrement privés de mémoire. Ces derniers, appelés Vestiges, conservent certains réflexes acquis avant leur arrivée. Leur origine demeure inconnue."
+    ],
+    "context": [
+      "Les dérèglements constatés depuis la 74ᵉ Transition modifient la forme et l’étendue des zones. Les Rift gagnent du terrain. Pour la première fois dans les relevés connus, les oscillations du Chronal s’écartent de leur cycle habituel.",
+      "Les populations ont acquis, au fil des générations, des adaptations propres à leur environnement. Le déplacement des frontières expose certaines communautés à des conditions incompatibles avec leur physiologie. De nouvelles formes d’adaptation apparaissent dans les secteurs les plus instables.",
+      "À la 76ᵉ Transition, le Conseil des Nodes fait face aux revendications des Inversés Libres. Les changements de terrain renforcent l’importance des Guides du Chaos, capables d’anticiper une partie des variations locales."
+    ],
+    "links": ["places/3","origins/2","factions/1"]
+  }
+}

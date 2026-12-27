@@ -1,0 +1,1701 @@
+{
+  "eos": {
+    "name": "Éos",
+    "code": "EX-441007",
+    "tagline": "The Last Horizon — le monde-cœur où la nuit avance.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Eos est un monde où la nuit est mortelle. Des créatures que l'on ne nomme qu'à voix basse émergent chaque soir des ombres, portant une corruption qui défigure autant qu'elle tue. La nuit est plus longue en été qu'en hiver — ce qui est physiquement impossible et que personne n'a encore expliqué. Personne ne sort après le crépuscule hors des zones protégées. Ceux qui le font ne reviennent pas toujours.\n\nLa famille royale Lucis gouverne depuis près de cinq siècles depuis Castleblack, au cœur de Millionbell — la seule ville entièrement sûre, protégée par des murs d'obsidienne millénaires à l'origine inconnue, érigés bien avant que la nuit devienne mortelle. Leur pouvoir est absolu dans les murs. Leur légitimité est contestée en dehors. Et leur influence sur les factions internes à Millionbell — les tours de mage des Archimages, les Runistes de la famille Ainsworth, les Paladins de Caer Elysa, les Samourai de Lotus City, les marchands de la Cité des Larmes — est l'objet d'un équilibre politique permanent et fragile.\n\nAu-delà des murs : le Monde Obscur. Les villages fortifiés du Monde Connu tiennent comme ils peuvent. Les aventuriers de la guilde Orion poussent les limites. Et l'Ordre de l'Ombre, convaincu que la nuit est sacrée et nécessaire, observe et attend."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Le monde-cœur",
+            "body": "Cités-états, guildes, Académie Astoria : tout commence ici, et tout y revient."
+          },
+          {
+            "title": "La nuit avance",
+            "body": "Le Monde Obscur grignote village après village. Orion tient la ligne — pour l'instant."
+          },
+          {
+            "title": "Mille ans de murs",
+            "body": "Les remparts d'obsidienne précèdent la menace. Comme si quelque chose avait su."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "Millionbell & Castleblack",
+            "body": "ville-monde ceinte de murs d'obsidienne millénaires à l'origine inconnue. Castleblack est le cœur politique — forteresse de la famille Lucis. L'Académie Royale Astoria flotte au-dessus, île volante légendaire."
+          },
+          {
+            "title": "Le Monde Connu",
+            "body": "l'ensemble des territoires cartographiés et relativement sûrs hors Millionbell : Stone City (nœud commercial minier), Silvaria (cité des Elfes aux murs d'argent, gouvernée par Frederica), Eisen (Empire du Nord sous le Roi-Démon Gargandia, cité de Grendel), Rosegarden (cité steampunk de chercheurs et de Runistes)."
+          },
+          {
+            "title": "Le Monde Obscur",
+            "body": "tout ce qui existe au-delà des zones protégées. Villages fortifiés condamnés à terme, ruines de cités englouties par la nuit, routes que nul ne prend après le crépuscule."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "La Famille Lucis & Castleblack",
+            "body": "500 ans de règne depuis qu'ils ont supplanté les Everblack. Leur pouvoir repose sur les murs d'obsidienne dont ils revendiquent la maîtrise — une maîtrise qu'ils n'ont jamais vraiment eue, et le savent. Leur influence sur les autres factions de Millionbell est leur vrai levier."
+          },
+          {
+            "title": "Les Tours des Archimages",
+            "body": "Puissance magique concentrée en quelques individus d'une compétence terrifiante. Politiquement indépendants, impossible à ignorer. Leur loyauté envers les Lucis est conditionnelle — et tout le monde le sait."
+          },
+          {
+            "title": "Les Runistes d'Ainsworth",
+            "body": "Famille Ainsworth à la tête d'une école de runologie qui supplante progressivement la magie traditionnelle en efficacité pratique. Créateurs des Dolls. Leur influence politique croît en proportion de leur utilité militaire contre les créatures nocturnes."
+          },
+          {
+            "title": "Les Paladins de Caer Elysa",
+            "body": "Ordre religieux-militaire dont le temple forteresse est l'un des quartiers les plus sûrs de Millionbell. Protecteurs de la population, indépendants de la couronne en théorie. En pratique, leur financement vient de trop de sources différentes pour qu'ils soient vraiment neutres."
+          },
+          {
+            "title": "Les Samourai de Lotus City",
+            "body": "Quartier de Millionbell gouverné par un code d'honneur propre. Meilleurs combattants individuels de la ville. Leur allégeance va d'abord à Lotus City, ensuite au reste."
+          },
+          {
+            "title": "Les Marchands de la Cité des Larmes",
+            "body": "Quartier lacustre aux canaux permanents. Centre commercial de Millionbell. Leur richesse est leur protection et leur cible simultanément. Financent tout le monde pour rester neutres."
+          },
+          {
+            "title": "La Guilde Orion",
+            "body": "Gère les aventuriers du Monde Connu. Affiliée à la couronne mais avec une indépendance réelle. Leurs membres sont les seuls à s'aventurer régulièrement dans le Monde Obscur et à en revenir."
+          },
+          {
+            "title": "L'Ordre de l'Ombre",
+            "body": "Convaincus que la nuit est sacrée et nécessaire. S'opposent à toute tentative de la stopper. Présence dans toutes les factions principales de Millionbell — personne ne sait exactement qui en fait partie."
+          },
+          {
+            "title": "Les Everblack",
+            "body": "Famille déchue supplantée par les Lucis voilà près de cinq siècles. Officiellement disparue. Officieusement — quelque chose survit, quelque part, et n'a pas dit son dernier mot."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Millionbell & Castleblack",
+            "body": "La ville-monde et son cœur politique. Chaque quartier est une faction en miniature. L'Académie Royale Astoria flotte au-dessus — accessible sur invitation, formation des meilleurs de toutes les races du monde connu."
+          },
+          {
+            "title": "Rosegarden",
+            "body": "Cité steampunk de chercheurs, d'ingénieurs et de Runistes à l'architecture en cuivre et en verre. Centre de développement technologique du monde connu. Ses découvertes changent la donne contre les créatures nocturnes — quand elles ne créent pas de nouveaux problèmes."
+          },
+          {
+            "title": "La Cité des Larmes",
+            "body": "Quartier lacustre de Millionbell aux canaux permanents et aux marchés flottants. Architecture sur l'eau, économie du flux commercial. Là où tout se négocie — les ressources, les informations, et les loyautés."
+          },
+          {
+            "title": "Le Monde Obscur",
+            "body": "Tout ce qui existe au-delà des murs protecteurs. Village fortifiés condamnés à terme, routes que nul ne prend après le crépuscule, ruines de ce qui existait avant que la nuit devienne mortelle. C'est là que les aventuriers gagnent leur réputation — ou disparaissent."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Lignées d'Eos",
+        "entries": [
+          {
+            "title": "Humain",
+            "body": "Les humains sont les plus nombreux sur le continent, étant à l’origine des nombreux royaumes, de nombreux succès mais aussi de massacres, ils se divisent en plusieurs factions et s’organisent tous de manières différentes. De nature charismatique avec une adaptabilité sans pareille, les humains ont réussi à survivre dans ce monde hostile.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Elfe",
+            "body": "Les Elfes sont des êtres avec des facilités magiques, et par extension une longévité supérieure. Utilisé par le passé pour des expériences sur l’immortalité, c’est un peuple qui a été exploité, a été en guerre et qui s’est révolté de nombreuses fois. Connu également pour leur souplesse et une agilité déconcertante, certains vivent en forêt tandis que d’autres se sont installés en ville.\n\nDepuis les expériences, les elfes n’ont plus cette longévité tant convoitée.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Naga",
+            "body": "Les Nagas, issus des êtres draconiques, sont des hybrides entre la vie mortelle et celle des dragons anciens. Depuis la disparition de ces êtres draconiques, beaucoup de Nagas, appelés à l’époque les Enfants de Dragon, se sont alliés aux Dragons et ont été décimés par des Chasseurs, provoquant par la même occasion une disparition des dragons mais aussi des Enfants de Dragon.\n\nDésormais nommés Nagas pour éviter d’être diabolisés auprès de la population après leur alliance avec les dragons, ils ne sont plus nombreux au sein de la capitale.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Zre'yis",
+            "body": "Les Zre’yis sont des êtres issus des prestigieux dieux-sauvages qui sont à l’origine des techniques de combat au corps à corps. Possédant des corps mi-mortels, mi-sauvages, ils ont un attrait pour la métamorphose et le combat.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Nightbringer",
+            "body": "Les Nightbringers possèdent des cornes proéminentes ainsi qu’une couleur vive caractéristique. Ils sont connus pour une volonté de répandre le chaos. Néanmoins depuis la Sainte-Guerre, les Nightbringers sont considérés comme des êtres pouvant vivre en société, mais toujours assez mal perçus dans notre monde actuel.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Lightbringer",
+            "body": "Les Lightbringers ont été des alliés temporaires pendant la Sainte-Guerre et ont vécu assez longtemps proches des hommes pour connaître la mortalité et s’adapter à une vie courte. Ils sont perçus, parfois à tort, comme des alliés de l’Église et comme des saints — mais désormais, comme n’importe qui, ils sont en proie au désir ainsi qu’à toutes les fautes que peuvent accomplir les mortels.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Lucerna",
+            "body": "Les Lucernas sont des êtres apparus pendant la Guerre Sainte : ils ont été sujets à toutes les expériences horribles et inimaginables pour découvrir le secret de l’immortalité.\n\nIls portent un survêtement très reconnaissable, fait d’une matière magique inconnue dont la couleur change en fonction de l’orientation magique ou de l’origine de son porteur.\n\nVous êtes les rejetons de ces êtres : plus d’immortalité, le survêtement est toujours présent, mais vous êtes l’une des parties de la population les plus chassées — très précieux au marché noir. Il est très rare d’en croiser. Vous êtes rares.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Doll",
+            "body": "Créations issues des travaux d’Ainsworth datant de l’après-guerre, les Dolls étaient en premier lieu utilisées pour faire le lien entre les pays, les villes et les régions ravagés par la guerre. Remplaçantes dans les métiers tertiaires, elles ont eu tendance à disparaître ces derniers temps à cause du manque d’entretien et de la perte des plans originaux qui permettaient une réparation en profondeur — les réparations d’aujourd’hui n’étant que de surface. On les trouve désormais abandonnées dans d’anciennes mines, de vieilles demeures nobles datant de plusieurs siècles ou d’autres lieux peu fréquentés.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Kaïs",
+            "body": "Les Kaïs sont apparus depuis la Guerre Sainte. On dit que c’est une malédiction qui frappe des nouveau-nés, caractérisés par une seule chose : des yeux rouge vif.\n\nQuiconque porte cette malédiction est destiné à mourir à ses 25 ans.",
+            "badge": "SPÉCIALE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "Vers −1760 à −790 · Ère de Manadrained",
+            "body": "L’âge où la magie elle-même s’épuisait. Les royaumes naissants apprennent à survivre avec un mana qui se dérobe, et les premières grandes factions humaines s’organisent autour de ce qui en reste."
+          },
+          {
+            "title": "Vers −790 à −665 · Guerre Sainte",
+            "body": "Le grand embrasement. Lightbringers descendus aux côtés des hommes, Nightbringers porteurs de chaos, expériences interdites sur l’immortalité dont naîtront les Lucernas — cent vingt-cinq ans qui redessinent chaque frontière et chaque foi."
+          },
+          {
+            "title": "Vers −665 à −310 · Ère de l’Après-Guerre",
+            "body": "La reconstruction. Les travaux d’Ainsworth donnent naissance aux Dolls qui relient les régions ravagées, et les peuples apprennent à cohabiter avec leurs anciens ennemis."
+          },
+          {
+            "title": "Vers −310 à +215 · Ère de l’Extinction Draconique",
+            "body": "Les dragons anciens disparaissent, et les Enfants de Dragon restés fidèles sont traqués par les Chasseurs. De ces siècles de sang, leurs descendants garderont un autre nom : Naga."
+          },
+          {
+            "title": "Vers +215 à +1080 · Ère de l’Anomalie Deep Dark",
+            "body": "Une anomalie que nul n’explique s’installe au cœur du monde. Huit siècles durant, on bâtit, on scelle, on contourne le Deep Dark — et l’on apprend à ne pas poser certaines questions."
+          },
+          {
+            "title": "Vers +1080 à 1792 · Ère de la Légende d’Anzura Anblue",
+            "body": "L’âge des héros. Le nom d’Anzura Anblue traverse sept siècles de récits — exploits, fondations, serments — au point que nul ne sait plus où finit l’histoire et où commence la légende."
+          },
+          {
+            "title": "1792 à Aujourd’hui (1867) · Ère du Boom Techno-Magique d’Ainsworth",
+            "body": "La technologie épouse la magie sous la bannière d’Ainsworth. En trois générations, Millionbell devient la vitrine d’un monde qui accélère — et chaque prodige ouvre une nouvelle question."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "EX-441007 · LA NUIT AVANCE"
+          },
+          {
+            "title": "La nuit",
+            "body": "Chaque nuit, des créatures sortent. La nuit est plus longue en été qu'en hiver. Chaque nuit, quelqu'un ne rentre pas. Les murs d'obsidienne de Millionbell tiennent depuis un millénaire — érigés avant que la nuit devienne mortelle, comme si quelque chose avait su. Au-delà des murs : survivre est un exploit. Voyager la nuit est de la folie."
+          },
+          {
+            "title": "Murs d'Obsidienne",
+            "body": "Érigés il y a plus d'un millénaire · Antérieurs à la nuit mortelle · Origine inconnue · Repoussent tout ce que la nuit contient · Sans exception connue"
+          },
+          {
+            "title": "Dépêche",
+            "body": "Position toujours non résolue ; le monde a de nouveau quitté les radars."
+          }
+        ]
+      }
+    ],
+    "atlas": {
+      "planets": 792,
+      "systems": 174,
+      "galaxies": 19,
+      "population": 1921706580272
+    }
+  },
+  "andromeda": {
+    "name": "Andromeda",
+    "code": "EX-788210",
+    "tagline": "Le monde englouti — nations-vaisseaux, épaves et Abysseux.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Andromeda est un monde englouti. Après des siècles d'industrialisation et de profit, le monde a plongé dans un océan infini : les continents se sont changés en mers déchaînées, et la majorité de ses habitants a péri dans le cataclysme.\n\nDans un dernier effort industriel, les plus grandes nations — Vuskia, le pays de la neige mortelle ; Athein, le pays des ancêtres ; Abyssinia, la terre immergée, la plus influente de toutes ; Isban, le pays du désert sec ; et d'autres, plus mineures ou moins connues — ont conjugué les efforts de leurs nations pour bâtir d'immenses vaisseaux flottants portant chacun le nom de son pays, afin de survivre sur des eaux qui montaient chaque jour.\n\nDeux générations plus tard, les nations flottent toujours — rivales, endettées les unes envers les autres, et unanimes sur un seul point : la nuit, on ne navigue pas."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Un monde à explorer",
+            "body": "Cités-vaisseaux, mers sans cartes, horizons inconnus : tout reste à découvrir — et personne n'a encore tout vu."
+          },
+          {
+            "title": "Survie",
+            "body": "Eau douce, carburant, coques saines — et des sas qu'on verrouille chaque nuit, quand les Abysseux chassent."
+          },
+          {
+            "title": "Le monde d'autrefois",
+            "body": "Des villes entières dorment sous la surface, intactes, à portée de plongée. Ce qu'elles contiennent n'attend que vous."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "Les grandes villes-vaisseaux",
+            "body": "Vuskia, Athein, Abyssinia, Isban et leurs sœurs mineures : des nations entières à flot, quartiers empilés sur les ponts, dérivant au gré des courants et des alliances. Chaque vaisseau est une patrie, une loi et une mémoire."
+          },
+          {
+            "title": "Les épaves abandonnées",
+            "body": "navires morts, plateformes rouillées, arches inachevées du dernier effort industriel. Refuges de fortune, pièges à butin, territoires de pillards : tout ce qui flotte encore appartient au premier qui monte à bord."
+          },
+          {
+            "title": "La Fosse des Profondeurs",
+            "body": "l'abysse d'où remontent des sons structurés, la nuit. Aucune expédition n'en est revenue. Les Abysseux s'y concentrent depuis des mois, en nombre croissant."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "Les Harponneurs",
+            "body": "Seuls capables d'affronter les Abysseux. Chaque nation-vaisseau entretient son corps de Harponneurs — recrutés jeunes, entraînés durement, vénérés sur tous les ponts. Quand la nuit tombe et que les sas se verrouillent, ce sont eux qui restent dehors. Les rivalités entre nations s'arrêtent à leur uniforme : on ne marchande pas avec ceux qui tiennent la ligne."
+          },
+          {
+            "title": "Les Abyssiers",
+            "body": "Plongeurs du monde d'autrefois. Combinaisons pressurisées, paliers interminables, et des villes entières à fouiller sous la surface — Vael n'est que la plus connue. Abyssinia finance la moitié de leurs expéditions et garde, dit-on, le meilleur de ce qui remonte. Les Abyssiers, eux, gardent surtout ce qu'ils ont vu en bas. Et n'en parlent pas."
+          },
+          {
+            "title": "Les Explorateurs",
+            "body": "Nomades des eaux ouvertes. Ils cartographient les courants, les épaves émergées et les routes sûres entre les nations-vaisseaux — premiers arrivés partout, souvent premiers disparus aussi. Leurs cartes valent plus cher que l'eau douce, et toutes les nations les achètent. Même celles qui jurent ne pas en avoir besoin."
+          },
+          {
+            "title": "Les Dockers",
+            "body": "Le sang des villes-vaisseaux. Ils chargent, déchargent, réparent, amarrent — et savent tout ce qui transite d'une nation à l'autre. Aucun convoi ne part sans leur accord tacite, aucune rumeur ne circule sans passer par les quais. Toucher à un docker d'Isban, c'est bloquer un port de Vuskia : leurs guildes se répondent d'un vaisseau à l'autre."
+          },
+          {
+            "title": "Les Guildes de Bord",
+            "body": "La myriade de métiers civils qui fait tenir chaque nation-vaisseau : eau douce, vivres, énergie, maintenance des coques, quarts de veille. Sans elles, aucune nation ne tient une semaine — et toutes le savent. Elles n'ont ni armes ni bannières ; juste le pouvoir, très simple, de tout arrêter."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Abyssinia, la Capitale Flottante",
+            "body": "Le plus grand des vaisseaux-nations, et le plus influent. La « terre immergée » a emporté ses banques, ses chantiers et ses archives : c'est ici que se signent les traités, que se fixent les taux de l'eau douce, et que les autres nations viennent s'endetter. On dit qu'Abyssinia n'a jamais eu besoin de gagner une guerre — elle possède déjà les dettes des deux camps."
+          },
+          {
+            "title": "Vuskia, la Nef des Glaces",
+            "body": "Le vaisseau du pays de la neige mortelle croise dans les eaux froides du nord, coque renforcée contre les glaces dérivantes. Ses habitants, durs au froid et avares de mots, fournissent la meilleure eau douce du monde — de la glace ancienne, remorquée puis fondue. Personne ne comprend comment ils survivent à leurs propres hivers. Personne n'ose leur demander."
+          },
+          {
+            "title": "Athein, la Mémoire Flottante",
+            "body": "Le vaisseau du pays des ancêtres a sauvé moins de machines et plus d'archives que tout autre. Temples-ponts, registres généalogiques, rites du souvenir : Athein se souvient du monde d'avant pour tous les autres. Ses archivistes sont sacrés — et leurs silences se paient très cher."
+          },
+          {
+            "title": "Isban, l'Errante des Sables",
+            "body": "Le paradoxe fait vaisseau : le pays du désert sec survit sur l'eau. Isban a emporté ses serres arides, ses citernes et sa discipline de la soif — nul ne gaspille mieux que ceux qui n'ont jamais rien eu. Ses négociants en eau ont la réputation d'être inflexibles. C'est faux : ils sont pires."
+          },
+          {
+            "title": "Vael l'Engloutie",
+            "body": "La plus célèbre des métropoles sous la surface. Ses tours tiennent encore debout, ses vitrines sont pleines, ses horloges arrêtées à la même heure exactement. Les Abyssiers y descendent par vagues — et remontent parfois avec plus de questions que de butin."
+          },
+          {
+            "title": "La Fosse des Profondeurs",
+            "body": "L'abysse d'où montent, la nuit, des sons structurés. Les Abysseux s'y rassemblent en nombre croissant, comme convoqués. Aucune expédition n'en est revenue ; la dernière a cessé d'émettre en comptant. À rebours."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Fonctions & Origines",
+        "entries": [
+          {
+            "title": "Humain d'Andromeda",
+            "body": "Enfants du Déluge — nés sur les flots, dans les coursives d'une nation-vaisseau. On naît Vuskien, Atheinite, Abyssinien ou Isbanais ; puis le métier fait le reste : harponneur, abyssier, docker ou explorateur. Pied marin, méfiance instinctive de la nuit, et cette façon de compter la richesse en eau douce, en carburant et en coques saines. Ici, c'est le vaisseau qui donne le nom — et le métier qui fait la caste.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Abysseux",
+            "body": "Créatures marines d'une taille défiant toute mesure, apparues le jour même du Déluge. Le jour, elles ne sortent jamais. La nuit, elles attaquent — continuellement, méthodiquement, sans qu'on sache si c'est de la faim ou autre chose. Aucune cité n'a survécu à une nuit sans défense.",
+            "badge": "NON JOUABLE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "Époque du Déluge · 2162",
+            "body": "Le Déluge — l'apocalypse d'Andromeda. En un seul jour, les eaux engloutissent le monde, tous les registres s'arrêtent, et les Abysseux apparaissent — comme s'ils avaient toujours attendu."
+          },
+          {
+            "title": "2165",
+            "body": "Les derniers vaisseaux-nations sont achevés en pleine montée des eaux. Abyssinia, la première à flot, prend la tête du convoi mondial — et ne l'a jamais rendue."
+          },
+          {
+            "title": "2196",
+            "body": "La Guerre des Amarres oppose les nations-vaisseaux pour les routes, les hauts-fonds et les champs d'épaves. Elle fixe les rangs — Abyssinia en tête — et aucun traité n'a tenu depuis."
+          },
+          {
+            "title": "2224 — aujourd'hui",
+            "body": "La guerre des ressources continue. Les derniers témoins du monde d'avant s'éteignent, leurs registres avec eux."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "AND-01 · CLASSIFICATION : MONDE NOYÉ · SURVEILLANCE ABYSSALE ACTIVE"
+          },
+          {
+            "title": "Dépêche",
+            "body": "Les nations-vaisseaux renégocient les droits de passage au-dessus des épaves du Sud."
+          }
+        ]
+      }
+    ]
+  },
+  "clockwork": {
+    "name": "Clockwork",
+    "code": "EX-902113",
+    "tagline": "La planète-machine de K — mille ans d’engrenages.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Il y a mille ans, la Terre mourut. Non pas dans un cataclysme soudain, mais d'épuisement — ses ressources taries, son noyau éteint, son atmosphère en décomposition lente. Sa population fut divisée en deux : ceux qui montèrent à bord des arches spatiales et partirent vers les étoiles, et ceux qui furent laissés pour compte, trop pauvres, trop inutiles, trop nombreux pour les places disponibles. Ces derniers regardèrent les vaisseaux disparaître dans un ciel mourant, et attendirent la fin.\n\nElle ne vint pas. Pas comme prévu.\n\nUn horloger nommé K descendit dans les entrailles de la planète mourante et la reconstruisit. Non pas en la réparant — en la remplaçant entièrement. Il excava le noyau, les océans, les continents, jusqu'à ne laisser qu'une sphère creuse, et la remplit d'engrenages. Plus d'engrenages qu'il n'y a d'étoiles dans le ciel — plus de deux cents sextillions, selon les estimations. Des engrenages de la taille de continents portant des engrenages de la taille de pays portant des engrenages de la taille de villes. Chaque plateau-engrenage est une région. Chaque cité est construite dessus.\n\nIl créa également les K-Series : des automates à l'apparence humaine parfaite, dotés de cœurs mécaniques d'une puissance inimaginable, capables de dépasser toutes les limites connues. Ses compagnons. Ses gardiens. Ses enfants.\n\nAujourd'hui, la Clockwork Planet tourne. Trente mille tours de contrôle régulent sa température, ses saisons, sa lumière. Des trains cylindriques relient les plateaux rotatifs. Des avions sillonnent ses cieux artificiels. Et la Guilde des Meisters veille à l'entretien de la mécanique mondiale — parce que si les engrenages s'arrêtent, tout s'arrête."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Vivre sur les engrenages",
+            "body": "Les cités tiennent sur des rouages larges comme des continents ; quand un plateau tourne, des quartiers entiers changent de voisins."
+          },
+          {
+            "title": "Les tours-horloges",
+            "body": "30 000 tours synchronisent le monde. Le Second Upsilon les fait tomber, une par une — sans dire pourquoi."
+          },
+          {
+            "title": "L'héritage de K",
+            "body": "Le créateur a disparu. Ses K-Series aussi — tous, en une nuit, en l'An 6 941. Chacun cherche ce qu'ils ont laissé."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "",
+            "body": "La Clockwork Planet est une sphère d'engrenages imbriqués à perte de vue. Depuis l'espace, elle apparaît d'un jaune mat métallique. Une Bobine Équatoriale orbite son équateur, alimentée par la lune — seul vestige naturel de l'ancienne Terre — et fournit l'énergie qui fait tourner l'ensemble du système. L'intérieur de la planète est un vide comparable au vide spatial : quiconque y tombe est écrasé par la pression avant d'étouffer."
+          },
+          {
+            "title": "Les Plateaux-Engrenages",
+            "body": "chaque plateau est une région autonome avec sa propre culture, son propre gouvernement, ses propres ressources. Certains sont industriels, d'autres agricoles, d'autres encore purement commerciaux. Ils tournent à des vitesses différentes, ce qui complique les voyages entre régions."
+          },
+          {
+            "title": "Les Tours de Contrôle",
+            "body": "trente mille structures monumentales régulant la température, le climat et la luminosité de chaque zone. La Guilde des Meisters en assure la maintenance permanente."
+          },
+          {
+            "title": "Les Niveaux Profonds",
+            "body": "espaces entre les grands engrenages, partiellement habitables, où vivent ceux que la société des plateaux a rejetés. Les grilles purgées des anciens plateaux y reposent à différentes profondeurs."
+          },
+          {
+            "title": "Les Ruines de Plateaux Purifiés",
+            "body": "régions dont les engrenages ont subi des défaillances majeures et ont été purgés. Dangereuses, partiellement accessibles, riches en pièces mécaniques rares. Plus bas encore,les Niveaux Profonds : la pression augmente drastiquement à mesure qu'on descend — le cœur du monde aspire tout vers lui, comme un gigantesque siphon. Les derniers niveaux sont inaccessibles ; ce qui y tombe n'en remonte jamais."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "La Guilde des Meisters",
+            "body": "Organisation fondée dans les premières décennies de la Clockwork Planet pour maintenir le système en état de fonctionnement. Techniciens d'élite, ingénieurs et horlogers qui consacrent leur vie à l'entretien des engrenages. Respectés universellement. Politiquement neutres par principe — et par nécessité."
+          },
+          {
+            "title": "Les Augmentés de Fer",
+            "body": "Mercenaires cybernétiquement améliorés qui opèrent sur tous les plateaux. Implants mécaniques intégrés au corps, réflexes surhumains, loyauté négociable. Ni héros ni villains — des professionnels dont tout le monde a besoin et que tout le monde se méfie à juste titre."
+          },
+          {
+            "title": "Second Upsilon",
+            "body": "Ils font tomber les tours-horloges. Pas de revendication, pas de manifeste, pas de prisonniers à interroger : seulement des tours qui s'effondrent, et une précision qui suppose une connaissance intime du système. Personne ne sait ce qu'ils veulent — et certains murmurent que le gouvernement et le Second Upsilon cherchent en réalité la même chose : les K-Series disparus, ou ce qu'ils gardaient."
+          },
+          {
+            "title": "Le Conseil des Plateaux",
+            "body": "Assemblée représentant les gouvernements des principaux plateaux-engrenages. Bureaucratique, lent, perpétuellement paralysé par des intérêts contradictoires. Le seul organe politique à l'échelle planétaire — et le plus inefficace."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Le Pilier du Ciel",
+            "body": "Tour de contrôle principale régulant le plus grand plateau de la planète. Haute de plusieurs kilomètres, visible depuis la majorité des régions environnantes. Siège de la Guilde des Meisters. Si elle tombe, le plateau qu'elle régule entre en dysfonctionnement catastrophique dans les 72 heures."
+          },
+          {
+            "title": "Grand Plateau Vermis",
+            "body": "Le plus vaste plateau-engrenage de la planète — un continent mécanique à lui seul. Plusieurs dizaines de millions d'habitants répartis en centaines de villes. Centre économique et culturel de la Clockwork Planet. Enjeu permanent de tous les conflits politiques."
+          },
+          {
+            "title": "Les Abysses de Ferrach",
+            "body": "Le plus grand réseau habité des Niveaux Profonds. Labyrinthe de grilles purgées, de conduits géants et de mécanismes abandonnés. Siège des communautés d'exclus, des Augmentés hors-service et de quiconque a une raison de disparaître de la surface."
+          },
+          {
+            "title": "La Cité Tournante de Caelum",
+            "body": "Métropole construite sur un plateau en rotation rapide — ses habitants ont développé une architecture unique adaptée à la force centrifuge permanente. Considérée comme la merveille architecturale de la Clockwork Planet. Cible symbolique récurrente de Second Upsilon."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Fonctions & Origines",
+        "entries": [
+          {
+            "title": "Humain de Plateau",
+            "body": "Né sur les engrenages, façonné par la culture de son plateau d'origine. Diversité totale selon la région. Ce qu'ils partagent : une relation intime avec la mécanique qui les entoure, et l'ignorance confortable de ce qui se passe vraiment dans les Niveaux Profonds.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Automate Conscient",
+            "body": "Créés pour servir, devenus autre chose. Leur conscience est réelle, leur statut légal reste flou selon les plateaux. Certains sont intégrés, d'autres marginalisés. Tous naviguen entre l'identité qu'on leur a donnée et celle qu'ils se construisent.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "K-Series",
+            "body": "Automates créés directement par K. Apparence humaine parfaite. Cœurs mécaniques d'une puissance sans équivalent, capables de dépasser des limites que la physique ordinaire considère comme absolues. Extrêmement rares. Leur loyauté est envers K — et eux seuls savent ce que cela implique vraiment.",
+            "badge": "JOUABLE — RARE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "An 0 · le Grand Arrêt",
+            "body": "La planète meurt — l'apocalypse de Clockwork. L'humanité se fracture : les arches fuient vers les étoiles ; K, lui, reste, et offre une nouvelle vie au monde."
+          },
+          {
+            "title": "An 1",
+            "body": "K reconstruit le monde en engrenages — 200 sextillions de rouages, 30 000 tours de contrôle."
+          },
+          {
+            "title": "An ~2 540",
+            "body": "Forge des K-Series, gardiens mécaniques du grand ouvrage."
+          },
+          {
+            "title": "An ~6 160",
+            "body": "Fondation de la Guilde des Meisters, héritière du savoir d'entretien."
+          },
+          {
+            "title": "An 6 941",
+            "body": "Les K-Series disparaissent. Tous. En une seule nuit, sans un signal — et personne n'a jamais retrouvé le moindre rouage."
+          },
+          {
+            "title": "An 6 993 — aujourd'hui",
+            "body": "Le Second Upsilon fait tomber les tours-horloges, une par une. Chaque chute rapproche le monde de l'erreur que personne ne sait réparer."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "CWP-02 · TOURS ACTIVES : 30 000 · SYNCHRONISATION : 99.7% · SYSTÈME NOMINAL"
+          },
+          {
+            "title": "Dépêche",
+            "body": "Une maintenance planétaire de vingt jours est annoncée ; les horloges publiques seront décalées."
+          }
+        ]
+      }
+    ]
+  },
+  "cordelia": {
+    "name": "Cordelia",
+    "code": "EX-155674",
+    "tagline": "Le refuge lumineux né après la Guerre des Sphères.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Cordelia est un monde de lumière douce et de magie quotidienne. Les forêts y atteignent des hauteurs vertigineuses, traversées de bioluminescences permanentes. Les rivières changent de couleur selon les saisons. Les villages de druides sont construits dans les branches des arbres les plus anciens, reliés par des passerelles végétales que des siècles de croissance guidée ont rendues aussi solides que la pierre. La magie est ici aussi naturelle que respirer — elle sert à faire lever le pain, à soigner les égratignures, à faire fleurir un jardin en hiver.\n\nC'est un monde cosy. Paisible. Presque trop.\n\nCar Cordelia a une histoire qu'elle ne raconte pas. Son passé est fondé sur la Guerre des Sphères — on n'en dit presque rien, sinon que des crimes contre nature y furent commis, et qu'une civilisation ancienne a tout brûlé pour prendre ce qu'elle voulait. Ce que cette civilisation a laissé derrière elle — malédictions millénaires, créatures corrompues que les forêts contiennent à peine, artefacts dangereux enfouis sous les racines — constitue la vraie menace de Cordelia. Non pas une guerre entre nations, non pas un conquérant, non pas une catastrophe naturelle. Juste l'héritage empoisonné de ceux qui étaient là avant, qui surgit par à-coups là où personne ne l'attend.\n\nLes habitants de Cordelia ne sont pas en guerre. Ils prospèrent, ils chantent, ils cultivent. Les tensions entre eux sont rares et mineures. Mais parfois, dans une forêt qu'on croyait saine, quelque chose de vieux se réveille."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Un quotidien douillet",
+            "body": "Marchés fleuris, auberges chaleureuses, saisons douces : la plupart des aventures commencent autour d'une tarte."
+          },
+          {
+            "title": "Le passé affleure à peine",
+            "body": "La corruption de la Guerre des Sphères survit dans quelques lieux reculés, sous d'autres formes. Une part infime du quotidien — mais elle existe."
+          },
+          {
+            "title": "Reliques sous scellés",
+            "body": "Ce que les vainqueurs ont enfermé ne doit jamais être rouvert. Évidemment, quelqu'un finit toujours par ouvrir."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "La Forêt des Mille Souffles",
+            "body": "forêt centrale immense, territoire des Chevaliers Floraux. Les arbres y atteignent trois cents mètres. La lumière y est filtrée en permanence. On dit que la forêt est consciente — elle guide ceux qui se perdent et égare ceux qui viennent chercher ce qui n'appartient pas."
+          },
+          {
+            "title": "Les Villages de Druides",
+            "body": "communautés prospères construites dans les hauteurs des arbres géants. Chaque village a sa propre spécialité — tisserands de lumière, herboristes, soigneurs, archivistes de la nature. Reliés entre eux par des routes végétales entretenues collectivement."
+          },
+          {
+            "title": "Les Plaines Dorées",
+            "body": "prairies lumineuses à la périphérie de la forêt, ponctuées de champs de fleurs magiques et de marchés itinérants. Cœur commercial de Cordelia."
+          },
+          {
+            "title": "Les Lisières Tachées",
+            "body": "zones où quelque chose de l'ancien monde remonte. Forêt qui noircit par plaques, créatures déformées aperçues à l'aube, artefacts qui émergent du sol après les pluies fortes. Peu nombreuses, mais en lente expansion. Partout ailleurs, la douceur : les bourgs portent des noms qui sentent la tarte tiède —Emberglow, Firefly Forest, Honeybrook, Maplewick, Willowshade, Cinnamon Hollow."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "Les Chevaliers Floraux",
+            "body": "Gardiens de la Forêt des Mille Souffles et de la Source Primordiale qui la maintient vivante. Êtres de trois mètres aux armures organiques qui semblent pousser de leur propre peau. Peu nombreux, présents depuis des temps immémoriaux. Leur origine est un mystère que personne n'a réussi à percer."
+          },
+          {
+            "title": "L'Ordre des Racines Profondes",
+            "body": "Mages et druides spécialisés dans la magie végétale ancienne. Gardiens des archives de Cordelia — y compris celles qui documentent l'ancienne civilisation et ses crimes. Ils savent plus que quiconque sur ce qui est enfoui sous les forêts. Et ils choisissent soigneusement ce qu'ils partagent."
+          },
+          {
+            "title": "Les Porteurs de Lumière",
+            "body": "Marchands itinérants et messagers qui relient les villages entre eux. Premiers à voir les anomalies — une route qu'ils connaissaient par cœur soudainement noircie, un village qui ne répond plus. Leur réseau d'information est le plus étendu de Cordelia, et ils en ont conscience."
+          },
+          {
+            "title": "Les Veilleurs de l'Aube",
+            "body": "Faction de paladins dédiés à contenir les manifestations de l'ancien héritage. Quand quelque chose de corrompu surgit d'une Lisière Tachée, ce sont eux qu'on appelle. Solides, pragmatiques, peu nombreux. Ils ne cherchent pas à comprendre ce qu'ils combattent — juste à le repousser."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Sylvaris",
+            "body": "La plus grande ville de Cordelia, construite dans les branches d'un arbre millénaire unique dont le tronc fait plusieurs kilomètres de circonférence. Architecture entièrement organique, marchés permanents, bibliothèques végétales. Capitale culturelle et politique non officielle."
+          },
+          {
+            "title": "Le Sanctuaire des Racines",
+            "body": "Cœur de la Forêt des Mille Souffles. Seuls les Chevaliers Floraux et les membres les plus élevés de l'Ordre des Racines Profondes y ont accès. La Source Primordiale brûle quelque part en dessous. Ce qu'elle retient exactement reste le secret le mieux gardé de Cordelia."
+          },
+          {
+            "title": "Les Plaines du Soleil Caché",
+            "body": "Prairies lumineuses traversées de rivières changeantes. Lieu de rassemblement pour les marchés saisonniers et les festivals. La lumière y est particulièrement dorée en fin de journée, filtrée par la canopée lointaine de la forêt centrale. Endroit le plus paisible du monde connu."
+          },
+          {
+            "title": "La Lisière de Vorn",
+            "body": "La plus grande et la plus inquiétante des Lisières Tachées. Zone où un village entier a été évacué il y a trois générations après que quelque chose a émergé du sol. Les Veilleurs de l'Aube en tiennent le périmètre. Ce qui est à l'intérieur n'est pas mort — juste contenu."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Peuples de Cordelia",
+        "entries": [
+          {
+            "title": "Humain Sylvestre",
+            "body": "Habitants des villages arboricoles, façonnés par des générations de vie en hauteur et en harmonie avec la forêt. Habiles, communautaires, attachés à leurs traditions. Leur rapport à la magie est intuitif et quotidien.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Sylvain",
+            "body": "Mi-végétal, mi-humanoïde. Leur peau présente des motifs de branches et de feuilles. Ils communiquent avec les arbres anciens et ressentent la santé de la forêt comme une extension de leur propre corps. Quand une Lisière Tachée s'étend, ils sont les premiers à le sentir.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Enfant de Racine",
+            "body": "Humains nés à proximité des Racines Profondes, imprégnés depuis la naissance d'une magie végétale plus ancienne et plus puissante. Dons particuliers pour comprendre et manipuler les artefacts anciens — ce qui en fait des alliés précieux et des cibles pour ceux qui cherchent ces artefacts.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Chevalier Floral",
+            "body": "Gardiens dont l'origine reste inexpliquée. Leur présence est rassurante. Leurs décisions sont incompréhensibles. Ils ne recrutent pas, ne s'expliquent pas, et n'échouent jamais là où ils choisissent d'intervenir — ce qui rend leur inaction dans certaines situations encore plus inquiétante.",
+            "badge": "NON JOUABLE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "La Guerre des Sphères — jusqu'à l'An 0",
+            "body": "On n'en enseigne presque rien, sinon que le monde a failli ne pas y survivre. Malédictions, artefacts et créatures corrompues en sont les cicatrices."
+          },
+          {
+            "title": "An 0 · la Grande Accalmie",
+            "body": "Les peuples déposent les armes. Les vainqueurs scellent ce qui ne doit jamais être retrouvé — mais la corruption, elle, n'a pas signé : elle subsiste dans les lieux reculés, sous d'autres formes."
+          },
+          {
+            "title": "An 214 · début de l'Ère Florale",
+            "body": "La douceur devient un art de vivre. Les ordres protecteurs veillent, discrètement."
+          },
+          {
+            "title": "An 1 114 — aujourd'hui",
+            "body": "L'héritage de l'ancien vice refait surface, une relique et une malédiction à la fois."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "COR-03 · SOURCE PRIMORDIALE : STABLE · LUMIÈRE CONSTANTE"
+          },
+          {
+            "title": "Dépêche",
+            "body": "Les Veilleurs de l'Aube ferment un périmètre après une émergence."
+          }
+        ]
+      }
+    ]
+  },
+  "eryndor": {
+    "name": "Eryndor",
+    "code": "EX-663098",
+    "tagline": "La nuit éternelle — cours vampiriques et sous-cités.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Il y a trois cents ans, un conclave vampirique convoqua le Rituel du Grand Silence et propulsa des cendres magiques dans l'atmosphère d'Eryndor, coupant définitivement la lumière solaire. Présenté comme un accident. C'était une prise de pouvoir calculée sur plusieurs générations, exécutée avec une précision d'horloge. Les vampires régnaient déjà dans l'ombre — ils régnèrent ensuite en plein jour, ou plutôt en pleine nuit éternelle.\n\nTrois cents ans plus tard, les guerres intestines vampiriques font autant de ravages que la domination elle-même. Les grandes cités du sang — chacune sous l'autorité d'un seigneur vampire dont elle porte les couleurs — se livrent des conflits permanents pour les territoires, les ressources humaines, et le prestige. Pendant ce temps, les humains profitent de ces divisions pour étendre leurs micro-cités souterraines, grignoter du terrain, survivre et peut-être plus que survivre.\n\nCar la Lune Rouge est là depuis avant le vivant lui-même — présente dans les écrits les plus anciens, permanente depuis que le jour a disparu. Et une faction vampirique minoritaire commence à penser qu'elle n'est pas une bénédiction. Qu'elle est une chaîne. Que briser ce qu'elle représente coûterait tout — et que ça vaut peut-être le prix."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "An 1 987 de la Nuit",
+            "body": "Le Voile fut forcé par les seigneurs vampires : deux millénaires sans soleil, et un ordre entier bâti dessus."
+          },
+          {
+            "title": "La magie du sang",
+            "body": "Les Treize Cités du Sang en sont l'expression suprême : architecture, monnaie, serments — tout s'y paie en vitalité. Un art réservé aux vampires et aux demi-sang."
+          },
+          {
+            "title": "Trois peuples, deux camps visibles",
+            "body": "Vampires en guerre entre eux, humains en expansion souterraine, Nightcrawlers cachés des deux."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "Les Cités du Sang",
+            "body": "métropoles vampiriques construites dans des forêts mortes titanesques, les troncs faisant des kilomètres de haut. Chaque cité porte le nom de son seigneur régnant et ses propres codes esthétiques. La Cité du Sang Écarlate du Primordial, la Cité des Sentinelles de la Nuit Noire pour le seigneur maître de la transformation, d'autres encore. Chacune est un État indépendant avec ses propres règles concernant les humains."
+          },
+          {
+            "title": "Les Sous-Cités Rocheuses",
+            "body": "réseau de cavernes et de tunnels à l'abri de la Lune Rouge, où les humains ont bâti leurs propres sociétés souterraines. Labyrinthiques, organisées, étonnamment vivantes."
+          },
+          {
+            "title": "Les Terres Grises",
+            "body": "no man's land entre la surface dominée par les vampires et les sous-cités humaines. Territoire des Nightcrawlers, des Rénégats et de tous ceux qui n'appartiennent ni à un camp ni à l'autre."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "La Noblesse du Silence",
+            "body": "Les vampires anciens qui gouvernent les grandes cités par la tradition et la terreur raffinée. Convaincus que leur ordre est éternel, irrités par les guerres entre cités qu'ils jugent indignes — mais incapables de les arrêter."
+          },
+          {
+            "title": "Les Rénégats de l'Aube",
+            "body": "Faction vampirique convaincue que la Lune Rouge est une prison cosmique qui empêche leur espèce d'évoluer. Cherchent à la briser — même si personne ne sait ce que ça signifie vraiment. Traqués par la Noblesse, craints par les humains."
+          },
+          {
+            "title": "La Résistance des Profondeurs",
+            "body": "Réseau humain organisé dans les sous-cités rocheuses. Cellules isolées, guérilla permanente, information partagée avec précaution. Ils ne cherchent pas à vaincre les vampires — juste à survivre et à gratter du terrain pendant que les cités se font la guerre."
+          },
+          {
+            "title": "Les Chasseurs de l'Aube",
+            "body": "Humains qui ont fait le choix offensif. Équipés d'armes anti-vampires développées dans les sous-cités, ils opèrent en surface, traquent les seigneurs isolés et attaquent les convois. Héros pour certains, fous dangereux pour d'autres."
+          },
+          {
+            "title": "Les Soumis",
+            "body": "Humains qui ont choisi la survie par la soumission. Vivent sous protection vampirique en échange de leur vitalité prélevée régulièrement. Méprisés par la Résistance, utiles pour les cités. Leurs motivations sont rarement aussi simples qu'elles n'y paraissent."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "La Cité du Sang Écarlate",
+            "body": "Siège du Vampire Primordial — le plus ancien, le plus puissant, celui dont personne ne connaît le vrai nom. Forteresse organique construite dans les restes d'une forêt de séquoias morts. Architecture d'une beauté cruelle. Centre politique de fait des cités vampiriques — quand elles acceptent de se parler."
+          },
+          {
+            "title": "La Cité des Sentinelles de la Nuit Noire",
+            "body": "Domaine du seigneur vampire dont la maîtrise de la transformation en chauve-souris géante n'a pas d'équivalent. La cité est construite à la verticale — ses habitants se déplacent principalement en vol. Les humains qui y vivent sous protection font partie du décor."
+          },
+          {
+            "title": "Les Catacombes de Fer",
+            "body": "Le plus grand complexe de sous-cités humaines connu. Des dizaines de kilomètres de tunnels, plusieurs centaines de milliers d'habitants. Centre de la Résistance des Profondeurs. Inexpugnable — les vampires ne peuvent pas suivre dans les profondeurs rocheuses."
+          },
+          {
+            "title": "Les Terres Grises",
+            "body": "Zone tampon entre surface et sous-sol. Ni loi vampirique ni loi humaine. Marchés clandestins, refuges pour Nightcrawlers, points de rendez-vous pour les Rénégats. Le seul endroit où un humain et un vampire peuvent se retrouver sans que l'un soit automatiquement la proie de l'autre."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Natures d'Eryndor",
+        "entries": [
+          {
+            "title": "Humain de Surface",
+            "body": "Ceux qui n'ont pas fui sous terre. Soit sous protection vampirique, soit en survie active dans les Terres Grises. Endurés, méfiants, experts en navigation sociale dans un monde qui les considère comme des ressources.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Humain des Profondeurs",
+            "body": "Nés et élevés dans les sous-cités rocheuses. Connaissent les tunnels mieux que quiconque, voient dans l'obscurité presque aussi bien que les vampires. Ont développé une culture à part entière, distincte du monde de surface.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Vampire",
+            "body": "Immortels au sens pratique, nourris par la vitalité humaine, amplifiés par la Lune Rouge. La politique vampirique est aussi complexe et meurtrière que n'importe quelle cour royale. Jouer un vampire, c'est naviguer dans des siècles d'alliances et de trahisons.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Nightcrawler",
+            "body": "Humains ayant survécu à une morsure vampirique sans se transformer. Ils aspirent la vitalité des autres — involontairement, par contact prolongé. Ni humains ni vampires, cachés des deux camps. Oscillant en permanence entre leurs deux natures.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Vampire Primordial",
+            "body": "Les plus anciens. Une catégorie à part, dont la puissance dépasse celle des vampires ordinaires dans des proportions que personne n'a jamais quantifiées. Il en existe peut-être trois. Peut-être moins.",
+            "badge": "NON JOUABLE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "An 1 de la Nuit",
+            "body": "Le Voile des Cendres tombe — non pas un accident, mais un rituel : les seigneurs vampires l'ont forcé pour ne plus subir le jour. Immortels, libres d'aller partout, à jamais. Le dernier lever de soleil entre dans la légende."
+          },
+          {
+            "title": "An 24",
+            "body": "Fondation des Treize Cités du Sang, nommées d'après leurs seigneurs — l'expression suprême de la magie du sang, jusque dans leurs murs."
+          },
+          {
+            "title": "An 287",
+            "body": "Les humains achèvent leurs premières sous-cités, hors de portée des cours vampiriques."
+          },
+          {
+            "title": "An 1 950",
+            "body": "Les guerres intestines s'embrasent entre les Treize Cités — les humains en profitent pour s'étendre."
+          },
+          {
+            "title": "An 1 987 de la Nuit — aujourd'hui",
+            "body": "Deux millénaires sans soleil. Les Nightcrawlers survivent cachés des deux camps, traqués par les deux."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "ERY-04 · NUIT ÉTERNELLE · LUNE ROUGE — PERMANENTE · SURVEILLANCE MAXIMALE"
+          },
+          {
+            "title": "La Lune Rouge",
+            "body": "La Lune Rouge pulse dans le ciel d'Eryndor depuis avant l'apparition du vivant. Présente dans les écrits les plus anciens. Devenue permanente depuis que le Voile des Cendres a effacé le jour. Son influence sur les vampires est incommensurable — et personne ne sait vraiment ce qu'elle est."
+          },
+          {
+            "title": "Dépêche",
+            "body": "Les Terres Grises signalent une hausse des convois nocturnes."
+          }
+        ]
+      }
+    ]
+  },
+  "hyperion": {
+    "name": "Hyperion",
+    "code": "EX-217455",
+    "tagline": "Les îles volantes au-dessus d’une mer de nuages mortelle.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Hyperion est un monde d'îles flottantes. La croûte terrestre, projetée en milliers de fragments par la concentration gravitationnelle du noyau, dérive en suspension permanente dans une atmosphère dense. Certains fragments font la taille de continents. D'autres, celle d'un jardin. Entre eux : le vide des courants d'air, les routes commerciales que chaque nation se dispute, et en dessous — la Mer de Nuages.\n\nLa Mer de Nuages tue. Ce n'est pas une légende, pas une superstition : tout ce qui passe en dessous de certaines formations nuageuses ne revient pas. La gravité du noyau y est si extrême que rien de vivant ne remonte. Chaque habitant d'Hyperion apprend cela avant de savoir marcher. La Mer de Nuages est la frontière absolue du monde connu — et les dirigeants des Grandes Îles s'assurent que personne ne creuse trop profond dans la question de ce qui se trouve vraiment en dessous.\n\nCar ils savent, eux. Et ce qu'ils savent, ils ne le disent pas.\n\nDepuis quelques saisons, des vents anormaux remontent de la Mer de Nuages. Pas un phénomène naturel. Quelque chose en bas envoie un signal."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Cinq îles-couronnes",
+            "body": "Celesmond, Aubevent, Hautecime, Orvalon, Griseciel : cinq trônes qui se partagent les ciels. En dessous, la Mer de Nuages ne rend jamais rien."
+          },
+          {
+            "title": "La Limite",
+            "body": "Franchir la frontière basse, c'est être happé vers le fond. Nul équipage n'est jamais remonté dire par quoi."
+          },
+          {
+            "title": "Les vents anormaux",
+            "body": "Des courants ascendants imprévus remontent du Couloir : les pilotes en vivent, les Conseils s'en inquiètent."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "",
+            "body": "Cinq îles-couronnes dominent les ciels d'Hyperion : Celesmond, Aubevent, Hautecime, Orvalon et Griseciel."
+          },
+          {
+            "title": "Celesmond",
+            "body": "la plus grande île-continent d'Hyperion. Surpeuplée, politiquement complexe, centre économique de facto du monde flottant. Plusieurs nations la partagent dans un équilibre instable que les guerres de territoire fragilisent régulièrement."
+          },
+          {
+            "title": "Les Îles Errantes",
+            "body": "fragments plus petits en dérive lente, villages de fortune, liberté totale et misère à parts égales. Territoire des Nomades du Vent."
+          },
+          {
+            "title": "L'Archipel des Tempêtes",
+            "body": "cluster d'îles moyennes aux conditions météorologiques extrêmes, incontrôlables et riches en minéraux rares. Personne ne le revendique officiellement. Tout le monde l'exploite clandestinement."
+          },
+          {
+            "title": "Le Couloir Ascendant",
+            "body": "zone où des matières et objets étranges remontent de la Mer de Nuages. Marchés clandestins, laboratoires improvisés et expéditions scientifiques s'y concentrent. Ce qui remonte n'est pas censé exister."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "Les Conseils Royaux de Celesmond",
+            "body": "Oligarchies qui gouvernent les grandes îles. Contrôlent les ressources, les routes commerciales et l'information sur la Mer de Nuages. Leur accord tacite pour ne jamais révéler ce qui se trouve en dessous est le secret le mieux gardé d'Hyperion."
+          },
+          {
+            "title": "La Flotte Libre des Cieux Fracturés",
+            "body": "Pirates organisés avec leur propre code, leurs propres îles, leur propre monnaie. Plus puissants que certains gouvernements, moins corrompus que la plupart. Leur territoire est partout et nulle part — les courants d'air sont leur mer."
+          },
+          {
+            "title": "Les Nomades du Vent",
+            "body": "Habitants des Îles Errantes. Libres au-delà de tout, pragmatiques jusqu'à l'os. Ils ne cherchent ni territoire ni pouvoir — juste les ressources pour continuer à dériver. Leur connaissance des courants est inégalée."
+          },
+          {
+            "title": "Les Lève-Voile",
+            "body": "Ceux qui s'approchent délibérément de la Mer de Nuages pour observer les anomalies, récupérer ce qui remonte, et chercher des réponses que les gouvernements veulent enterrer. Fous ou visionnaires selon l'interlocuteur. Souvent les deux."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Celesmond — Cœur des Hauts",
+            "body": "Capital politique et commercial de la plus grande île-continent. Architecture verticale sur plusieurs kilomètres de hauteur. Centre de toutes les guerres de pouvoir entre nations. La ville ne dort jamais — les marchandises et les trahisons circulent à toute heure."
+          },
+          {
+            "title": "Port Fracas",
+            "body": "Île pirate principale de la Flotte Libre des Cieux Fracturés. Construite sur les coques soudées de centaines de vaisseaux abandonnés. Architecture organique et chaotique qui s'est développée sans plan sur des décennies. Loi de la Flotte uniquement. Refuge pour tout ce qu'Hyperion veut oublier."
+          },
+          {
+            "title": "Le Couloir Ascendant",
+            "body": "Zone de remontées de la Mer de Nuages. Des objets que personne ne reconnaît, des matières aux propriétés inexplicables, et depuis quelques mois — des signaux structurés. Marché clandestin le plus actif du monde flottant."
+          },
+          {
+            "title": "Le Bord",
+            "body": "Falaise d'une Grande Île dominant directement la Mer de Nuages. Lieu de pèlerinage, d'observation et de désespoir. Les Lève-Voile y ont leurs postes d'observation permanents. Les gouvernements voudraient y interdire l'accès — ils n'en ont pas les moyens."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Peuples des Îles",
+        "entries": [
+          {
+            "title": "Aéro-Humain",
+            "body": "Humains adaptés à des générations de vie en altitude. Poumons développés, équilibre naturel sur terrain instable, rapport au vide sans vertige. Diversité culturelle totale selon l'île d'origine.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Pirate des Cieux",
+            "body": "Pas seulement un métier — une identité. Né sur les vaisseaux de la Flotte ou recruté jeune, formé aux courants et au combat aérien. Code d'honneur propre, loyauté à l'équipage avant tout.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Nomade du Vent",
+            "body": "Habitant des Îles Errantes. Léger, mobile, expert en survie minimale. Ne possède que ce qu'il peut porter. Sa richesse est sa connaissance des courants.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Lève-Voile",
+            "body": "Ceux qui ont choisi la limite comme vocation. Équipement spécialisé, résistance physique développée, curiosité pathologique. Ils savent des choses que les gouvernements préféreraient qu'ils ignorent.",
+            "badge": "JOUABLE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "An 0 · l'Ascension",
+            "body": "Les îles s'élèvent au-dessus de la Mer de Nuages. Ce qu'il y a dessous est aussitôt scellé dans le secret."
+          },
+          {
+            "title": "An ~380 · Ère des Couronnes",
+            "body": "Les Conseils Royaux se partagent les ciels, île par île."
+          },
+          {
+            "title": "An 1 542",
+            "body": "Port Fracas devient le refuge de la Flotte Libre des Cieux Fracturés."
+          },
+          {
+            "title": "An 1 590",
+            "body": "Des vents anormaux remontent du Couloir Ascendant. Les dirigeants savent quelque chose — et se taisent."
+          },
+          {
+            "title": "An 1 602 — aujourd'hui",
+            "body": "La course à la technologie gravitationnelle décidera qui domine tous les ciels."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "HYP-05 · PAS DE SOL CONNU · NOYAU : STABLE · VENTS DESCENDANTS ANORMAUX"
+          },
+          {
+            "title": "Mer de Nuages",
+            "body": "Toute formation nuageuse dense constitue une frontière absolue de non-retour. Tout ce qui passe en dessous ne revient pas. Ce n'est pas une légende. La gravité du noyau y est si extrême que rien de vivant ne remonte. Chaque habitant d'Hyperion apprend cela avant de savoir marcher."
+          },
+          {
+            "title": "Dépêche",
+            "body": "Deux îles volantes ont dérivé hors de leur couloir aérien ; navigation déconseillée."
+          }
+        ]
+      }
+    ]
+  },
+  "inertia": {
+    "name": "Inertia",
+    "code": "EX-580341",
+    "tagline": "Le carrefour galactique face à l'Instabilité.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Inertia est une station spatiale datant d'avant la guerre contre les forces du chaos. Elle s'est formée d'année en année formant un hub spatial tellement énorme qu'il est désormais un incontournable de la galaxie. Ce hub spatial est tellement prisé qu'on y trouve en condensé toutes les productions de la galaxie, des planètes environnantes et éloignées. On y trouve tous les produits exotiques et les technologies partagées entre les civilisations.\n\nMais on y trouve également tous les problèmes de la galaxie regroupés au même endroit.\n\nOn raconte que l'économie s'écroule, que la démographie explose et qu'une seule corporation s'occupe de tout ça. On dit également que les légions du chaos se rapprochent et qu'elles détruisent tout sur leur passage. Une rumeur raconte que sur Lushaka, la planète océanique, un phénomène inexplicable s'est produit. Réduisant la planète au silence et sa population également."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "LES SANS NOMS",
+            "body": "Une organisation légendaire, on raconte qu'elle fourre son nez dans toutes les affaires de la galaxie."
+          },
+          {
+            "title": "L'Anomalie",
+            "body": "On raconte que sur plusieurs mondes, un phénomène dangereux se produit sans pour autant en connaître la cause."
+          },
+          {
+            "title": "Les Passages Clandestins",
+            "body": "Les trous de vers éphémères deviennent de moins en moins nombreux pour passés de système solaire à l'autre ou de galaxie en galaxie."
+          }
+        ]
+      },
+      {
+        "id": "galaxies",
+        "title": "Galaxies du Réseau",
+        "entries": [
+          {
+            "title": "Voie Lactée",
+            "body": "Une galaxie lointaine étant la plus ancienne abritant la vie. Elle est tellement éloignée qu'on ne connaît que son nom."
+          },
+          {
+            "title": "Abelane",
+            "body": "Galaxie abritant les plus grandes corporations où le développement est roi ainsi que la production et l'exploitation."
+          },
+          {
+            "title": "Doramon",
+            "body": "Une galaxie non explorée où on colporte des informations partielles. Les habitants semblent tous dotés d'une intelligence surhumaine."
+          },
+          {
+            "title": "Erethian",
+            "body": "Une galaxie connue pour son sel ainsi que ses épices, les marchands en sont dépendants pour leurs commerces."
+          },
+          {
+            "title": "Holstein",
+            "body": "Composée principalement de naines oranges, Holstein est une galaxie calme ayant abrité la vie autrefois. Nul ne sait ce qui est arrivé aux civilisations."
+          },
+          {
+            "title": "La Couronne de Laurier",
+            "body": "Lieu de la première guerre mécanique, La Couronne de Laurier est la galaxie ayant abrité pour la première fois la conscience des Omnitrons, donnant naissance à Aurelius, le Roi-Philosophe."
+          },
+          {
+            "title": "Mollis-II",
+            "body": "Une galaxie de complaisance connue pour son meilleur vaisseau de croisière : Le Félicité."
+          },
+          {
+            "title": "Sigma",
+            "body": "Une galaxie ravagée par les créatures automatisées. Elle a été la première cible de la Légion du Chaos."
+          },
+          {
+            "title": "Sigmar-III",
+            "body": "Galaxie voisine de Sigma, elle a été le refuge des Omnitrons après la guerre."
+          },
+          {
+            "title": "Silverchain",
+            "body": "Similaire à Abelane, Silverchain est une galaxie connue pour sa chaîne d'approvisionnement et ses industries de production de masse."
+          },
+          {
+            "title": "Tia'nua",
+            "body": "Une galaxie morte détruite par la Légion du Chaos conduite par le Lord Ravager Zephyro."
+          }
+        ]
+      },
+      {
+        "id": "planets",
+        "title": "Planètes des Corridors",
+        "entries": [
+          {
+            "title": "New Londinium — la Forge de l'IBC",
+            "body": "New Londinium est une planète industrielle de production de masse connue des industriels pour son efficacité et par les habitants à cause de son nuage noir perpétuel dans le ciel.\n\nLa pollution a fait tant de ravages que la verdure n'y est qu'un lointain souvenir et que l'air propre y est réservé aux élites."
+          },
+          {
+            "title": "Adlivun — le Monde-Diamant",
+            "body": "Le monde diamant où naquit Shatteron, l'Aion de la Destruction pendant la guerre mécanique et l'invasion de l'Essaim. Avec son ascension en Aion, il détruisit son monde carbonisant toute sa surface, et détruisant également toute forme de vie dans le système stellaire d'Adlivun."
+          },
+          {
+            "title": "Moonshield — le Monde Écrasé",
+            "body": "Attaqué par la Légion du Chaos, Moonshield était le premier monde à avoir survécu à une attaque. Le bouclier entourant la planète était impénétrable. Mais un Lord Ravager a réussi à toucher le cœur de la planète provoquant un écrasement sur elle-même. Tout fut détruit.\n\nC'était un monde d'origine nordique."
+          },
+          {
+            "title": "Izumo — la Plaine des Sabres",
+            "body": "Un monde de valeur, de préceptes et de fer. On y forgea 12 lames à partir des 70.000 lames restantes sur la planète pour combattre les Kamis.\n\nEn moins de 10 générations, la planète fut transformée en une cité futuriste.\n\nLes Kamis détruirent l'entièreté de la surface ne laissant que la fin."
+          },
+          {
+            "title": "Takamagahara — le Royaume Divin",
+            "body": "Sous le soleil noir, Takamagahara est un monde suspendu au-dessus d'Izumo abritant les Kamis. Un jour ils descendirent sur la terre des vivants dans le but de les exterminer. Surpris par leur force, une lutte pour la survie fut enclenchée pendant des décennies. Ne finissant que par l'anéantissement."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "",
+            "body": "Des systèmes solaires, des Nébuleuses, des Planètes, des Galaxies, le monde d'Inertia regorge de phénomène et de monde distinct et à explorer. Mais également ces mondes regorgent de personnes avec du potentiel, des idées.\n\nIl y a la Station Inertia, une des plus grande stations artificielle de la galaxie, carrefour des marchands, croisement des plus grands penseurs."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "IBC — Interastral Barrier Corporation",
+            "body": "Placée sous l'Aion de la Préservation, l'IBC est une structure garantissant la paix dans toutes les galaxies et combat activement la Légion du Chaos.\n\nIls envoient des émissaires, ils négocient, ils protègent, ils lient ensemble les mondes qui pourrait s'entraider."
+          },
+          {
+            "title": "Les Légionnaires du Chaos",
+            "body": "La plus grande force de Shatteron, l'Aion de la Destruction, lâchée sur la galaxie pour y semer le chaos, ils détruisent tout sur leur passage et ne laissent que des cendres."
+          },
+          {
+            "title": "Les Pionniers de l'Horizon",
+            "body": "Héritiers de la volonté du Pionnier, ils parcourent la galaxie en s'infiltrant dans toutes les histoires."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Station Inertia",
+            "body": "Une station connue de tous dans la galaxie. Elle est le centre démographique, économique et technologique de la majorité des galaxies. On y trouve toutes sortes d'organisations, de contrats, de personnes, c'est un chaos organisé."
+          },
+          {
+            "title": "Resort Planet - Astropolis",
+            "body": "Vous êtes stressé ? Vous manquez de sommeil ? Votre patron vous donne le travail de vos collègues avec des deadlines impossible ? N'attendez plus et prenez un billet pour Astropolis, la planète-vacance ! Pour seulement 5099C obtenez un billet avec le voyage inclus ! Vous êtes déjà tentés ? Alors n'attendez plus et réservez sur notre site !"
+          },
+          {
+            "title": "GreenHill",
+            "body": "Des plaines à perte de vue, des fleurs et des arbres colorants le ciel et la terre. Une destination parfaite pour votre bien-aimée n'est-ce pas ? Vous ne serez pas le premier à être tentée d'offrir un environnement parfait pour celle qui a une place particulière dans votre coeur."
+          },
+          {
+            "title": "Harlow-VI",
+            "body": "Après avoir vu toutes les horreurs du monde, vous sentez que vous n'êtes plus sensible à rien ? Harlow-VI est une planète conçue spécialement pour les grosses frayeurs. Elle vous fera sentir comme si vous étiez impuissants et désespérés comme à vous début !"
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Espèces Recensées",
+        "entries": [
+          {
+            "title": "Humain Galactique",
+            "body": "Répandus dans une dizaine de systèmes solaires. Adaptabilité et diversité culturelle totale selon l'origine. Ni les plus forts ni les plus intelligents — mais présents partout où il y a une opportunité.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Foxiens",
+            "body": "Oreilles et queue vulpines, empathie d'une finesse redoutable — un Foxien lit une pièce entière rien qu'en y entrant. Clans familiaux étendus, mémoire orale impeccable. Offenser un Foxien, c'est offenser trois générations.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Lupans",
+            "body": "Meutes guerrières à l'honneur strict, crocs et hiérarchie assumés. Un Lupan seul est un Lupan en mission — ou en exil, et les deux sont dangereux. Mercenaires d'élite de la Coalition de Défense, à condition que le contrat passe par l'alpha.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Omnitron",
+            "body": "Mécaniques pensants issus d'une création géniale dont on se dispute encore l'origine. Citoyenneté arrachée en l'an stellaire 31 400, au terme du plus long procès de l'histoire de la station. Logiques mais pas froids : chaque Omnitron cultive une obsession choisie — un art, une science, un jeu — qui le rend étonnamment vivant.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Astrites",
+            "body": "Les Astrites ont une silhouette d'humanoïde — mais leur corps entier est drapé d'une couche d'astral noir profond, aussi profonde qu'un trou noir, et aussi lumineuse que son horizon : là où ce noir rencontre le monde, leur contour brûle d'un liseré de lumière.",
+            "badge": "JOUABLE — RARE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "A.S. 0",
+            "body": "Pargod l'Aion de la Préservation, a commencé à érigé le Mur des Comètes Célestes pour protéger l'univers des menaces extérieurs."
+          },
+          {
+            "title": "A.S. 8 214",
+            "body": "Unification d'une grande partie de la galaxie sous la bannière de l'IBC pour préserver la paix."
+          },
+          {
+            "title": "A.S. 31 356",
+            "body": "La Guerre d'Indépendance des Omnitrons commence et ravage les mondes mécaniques."
+          },
+          {
+            "title": "A.S. 44 780",
+            "body": "Première Apparition des Anomalies aux 4 coins de la galaxie."
+          },
+          {
+            "title": "A.S. 44 792 — cycle en cours",
+            "body": "La Grande Penseuse élabore la théorie du \"Couloir de Verre Imaginaire\" qui permettra de se déplacer librement dans les systèmes solaires et les galaxies sans restrictions."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "INT-06 · HUB GALACTIQUE · COULOIR DORÉ : STABLE · RÉSEAU DORÉ — NOMINAL"
+          },
+          {
+            "title": "Station Inertia",
+            "body": "COORD: 47.221·Ω · POP: 12.4M · NATIONALITÉS: 340+ · LANGUES: 1,847 recensées · TRAIN STELLAIRE UNIQUE ORBIT EXPRESS EN SERVICE · PASSAGES CARTOGRAPHIÉS: 7/7"
+          },
+          {
+            "title": "Dépêche",
+            "body": "Le trafic des Corridors dorés atteint un record : trois convois par heure vers l'Anneau II."
+          },
+          {
+            "title": "Réseau",
+            "body": "La Division cartographique met à jour le Registre des Mondes : 64 planètes recensées."
+          },
+          {
+            "title": "Bourse des corridors",
+            "body": "Le prix du passage vers la Voie lactée recule pour la troisième semaine."
+          },
+          {
+            "title": "Secteur",
+            "body": "Un vaisseau non identifié a été aperçu au-delà de l'Anneau III."
+          }
+        ]
+      }
+    ]
+  },
+  "nova": {
+    "name": "Nova",
+    "code": "EX-096872",
+    "tagline": "Les dômes assiégés — 47 anomalies, et l'Anomalie Zéro a bougé.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "La surface de Nova est inhabitable. Des nuées de nanorobots autonomes — leur origine, leur programmation, leur but restent inconnus — dévorent toute matière organique exposée en quelques minutes. Pas de végétation, pas d'animaux, pas de vie possible en dehors des dômes. L'humanité de Nova a construit sa civilisation à l'abri de ces structures, développant des villes entières sous leur protection.\n\nNovastella est la plus grande. Architecture monumentale quasi-futuriste, bâtiments qui défient la verticalité, une vie urbaine dense et constante. Mais Novastella ne dort jamais pour une autre raison : les anomalies. Des distorsions de la réalité qui émergent n'importe où, n'importe quand — dans un couloir résidentiel, au milieu d'une place commerciale, dans les fondations d'un bâtiment. Les Néantres — nom donné aux anomalies et aux entités qui en émergent — sont la menace quotidienne de la ville.\n\nL'ANEX gérait ça seul pendant des années. Puis les anomalies se sont multipliées. Désormais le gouvernement a ouvert les licences à des agences privées et des groupes indépendants. Plus d'effectifs. Plus de chaos. Plus de questions sur ce qui se passe vraiment."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Sous le dôme, le réseau",
+            "body": "La tour Novasphère irrigue tout : flux, Proxys, notifications. S'en éloigner, c'est devenir un fantôme."
+          },
+          {
+            "title": "47 anomalies actives",
+            "body": "Contre 12 par an autrefois. Les agences privées recrutent tout ce qui tient une arme ou un scanner."
+          },
+          {
+            "title": "L'Anomalie Zéro",
+            "body": "Hors de la zone habitable, la plus ancienne de toutes. Elle a bougé. Personne ne sait ce que ça veut dire."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "Anchorage",
+            "body": "le bord de mer de Novastella. Façade lumineuse, architecture soignée, anomalies gérées en temps réel par les équipes ANEX. La ville montre son meilleur profil ici — et ses cicatrices les plus récentes."
+          },
+          {
+            "title": "Sophora",
+            "body": "quartiers tranquilles et résidentiels, vie de quartier dense, anomalies imprévisibles qui surgissent dans les endroits les plus anodins. Population sous tension permanente habituée à ne pas en montrer."
+          },
+          {
+            "title": "L'Union",
+            "body": "centre névralgique de Novastella. Bâtiments colossaux quasi-futuristes, sièges des agences et des corporations, flux permanents de personnes et d'informations. Là où les décisions se prennent — et où les anomalies ont le plus d'impact."
+          },
+          {
+            "title": "L'Horizon School",
+            "body": "académie dédiée à la formation des Éveillés. Campus sécurisé, programmes intensifs, surveillance constante. Les meilleurs sortent de là. Les plus instables aussi."
+          },
+          {
+            "title": "Le Simmer",
+            "body": "zone interdite d'accès officiel. Anomalies permanentes, denses, instables. Les anomalies y sont permanentes, denses, instables — le quartier sert de laboratoire à ciel couvert aux Proxys comme aux agences."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "L'ANEX",
+            "body": "Agence officielle de gestion des anomalies. Gouvernementale en théorie, sous influence réelle de Nova Enterprise. Recrute, forme, et surveille les Éveillés enregistrés. Sa double mission non déclarée : neutraliser les Néantres ET contenir les Éveillés qui pourraient en causer d'autres."
+          },
+          {
+            "title": "Nova Enterprise",
+            "body": "Corporation qui contrôle l'ANEX dans les faits. Agenda propre sur les anomalies — études, exploitation, ce que personne d'autre ne sait encore. Ses intérêts ne correspondent pas toujours à la sécurité publique."
+          },
+          {
+            "title": "Les Proxys",
+            "body": "Hackers spécialisés dans le maintien du contact à l'intérieur des anomalies. Opèrent depuis l'extérieur, permettent aux agents qui entrent dans les Néantres de garder une ligne ouverte avec le monde normal. Indispensables. Non officiels. Tolérés par l'ANEX parce qu'il n'a pas le choix."
+          },
+          {
+            "title": "Les Agences Indépendantes",
+            "body": "Depuis que le gouvernement a ouvert les licences, des dizaines de petits groupes opèrent légalement sur les anomalies. Qualité variable. Motivations diverses. Certains sont efficaces. D'autres sont des amateurs qui font plus de dégâts que les Néantres eux-mêmes."
+          },
+          {
+            "title": "Les Éveillés Clandestins",
+            "body": "Hors registre ANEX. Libres mais traqués. Leurs capacités — déclenchées par une exposition à une anomalie — sont réelles et non déclarées. Certains cachent leur éveil par peur. D'autres par choix idéologique."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "L'Horizon School",
+            "body": "Académie de formation des Éveillés enregistrés. Architecture massive, programmes intensifs, surveillance constante des étudiants. Productionde les meilleurs agents de Novastella — et terrain de recrutement pour Nova Enterprise."
+          },
+          {
+            "title": "Le Dôme Héritage",
+            "body": "Un dôme secondaire, plus petit, construit pour simuler à l'identique la vie humaine d'avant la Fermeture : saisons artificielles, rues d'époque, ciel projeté. Un musée habité — et tous ses habitants ne savent pas qu'ils en sont les pièces."
+          },
+          {
+            "title": "La Tour Novasphère",
+            "body": "Le cœur battant du réseau. Son influence délimite le monde civilisé : là où son signal porte, la ville existe ; là où il meurt commence le Hors-Réseau. Tout en haut, un seul homme décide : le PDG de Nova. Et tout le monde reçoit ses notifications."
+          },
+          {
+            "title": "L'Anomalie Zéro",
+            "body": "Hors de la zone habitable, au-delà de la portée du réseau. La plus ancienne anomalie recensée — stable depuis toujours, croyait-on. Elle a bougé d'un mètre. Aucune expédition officielle n'est jamais allée assez loin pour la mesurer, et les officieuses ne sont pas revenues."
+          },
+          {
+            "title": "L'Union — Tour Nova",
+            "body": "Siège de Nova Enterprise au cœur du quartier central. Le bâtiment le plus haut de Novastella. Nul ne sait exactement ce qui se passe dans ses niveaux supérieurs. Les anomalies semblent l'éviter — ce qui est statistiquement impossible."
+          },
+          {
+            "title": "Les Tunnels Gris",
+            "body": "Réseau souterrain qui court sous l'ensemble de Novastella. Utilisé par les Éveillés clandestins pour se déplacer hors de portée des capteurs ANEX. Partiellement cartographié. Partiellement sûr."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Profils de Novastella",
+        "entries": [
+          {
+            "title": "Civil Non-Éveillé",
+            "body": "La majorité de la population. Vit avec les anomalies comme avec n'importe quel autre risque urbain — avec prudence, habitude et une capacité d'adaptation que personne à l'extérieur du dôme ne comprend vraiment.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Éveillé Enregistré ANEX",
+            "body": "Capacités déclenchées par une anomalie, déclarées, encadrées. Formé à l'Horizon School ou recruté directement. Sous surveillance permanente. La liberté en échange de la disponibilité.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Éveillé Clandestin",
+            "body": "Mêmes capacités, zéro encadrement. Hors registre par peur ou par conviction. Traqué par l'ANEX mais de plus en plus difficile à identifier dans une ville où tout le monde fait semblant d'être normal.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Agent de Nova Enterprise",
+            "body": "Objectifs qui ne correspondent pas toujours à la sécurité publique. Accès à des informations et des ressources que l'ANEX n'a pas. Loyauté envers la corporation — jusqu'où ça va, c'est la vraie question.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Hors-Réseau",
+            "body": "Le réseau, c'est l'influence de la tour Novasphère sur le dôme : flux, Proxys, notifications, identité. S'éloigner assez de la tour, c'est en sortir. Les Hors-Réseau vivent là, aux marges — sans flux, sans historique, sans existence administrative. Quand l'un d'eux revient vers le centre, la ville l'appelle « fantôme » — et le réseau met parfois plusieurs jours à admettre qu'il existe.",
+            "badge": "JOUABLE — RARE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "An 0 · la Fermeture",
+            "body": "Le monde extérieur tombe aux nanorobots. Les dômes se ferment — pour toujours."
+          },
+          {
+            "title": "An 74",
+            "body": "Novastella devient la plus grande ville sous dôme, quartier par quartier."
+          },
+          {
+            "title": "An 1 953",
+            "body": "Les anomalies passent de 12 par an à des dizaines simultanées. Les Proxys deviennent indispensables."
+          },
+          {
+            "title": "An 1 998",
+            "body": "47 anomalies actives. Les agences privées sont autorisées — l'État ne suffit plus."
+          },
+          {
+            "title": "An 2 020 — aujourd'hui",
+            "body": "L'Anomalie Zéro, hors de la zone habitable, a bougé d'un mètre. Personne ne sait ce que ça veut dire. Tout le monde a une théorie."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "NOV-07 · DOME NOVASTELLA · ANOMALIES ACTIVES : 47 · TENDANCE : CRITIQUE"
+          },
+          {
+            "title": "Relevé mensuel",
+            "body": "ANOMALIES ACTIVES CE MOIS : 74 · MOYENNE AN PRÉCÉDENT : 43 · TENDANCE : CRITIQUE"
+          },
+          {
+            "title": "Dépêche",
+            "body": "L'ANEX recense une 47e anomalie active dans le Simmer ; périmètre étendu."
+          }
+        ]
+      }
+    ]
+  },
+  "triangulum": {
+    "name": "Triangulum",
+    "code": "EX-734519",
+    "tagline": "Six zones, six lois physiques — et tout se dérègle.",
+    "sections": [
+      {
+        "id": "synopsis",
+        "title": "Synopsis",
+        "entries": [
+          {
+            "title": "",
+            "body": "Triangulum est un monde où la réalité n'est pas universelle. Des zones gravitationnelles distinctes — stables comme des anomalies permanentes depuis des siècles — ont permis à des civilisations entières de se construire dans des conditions que le reste du monde jugerait impossibles. À l'envers dans les Alter. En rotation dans les Gyréas. Aux frontières de micro-trous noirs dans les Rifts. Dans les rares Nodes — les Nodes — les humains ont bâti leurs centres politiques et commerciaux.\n\nCe qui était stable depuis toujours commence à bouger.\n\nLe Chronal oscille hors de son cycle pour la première fois dans les mémoires. Les Rifts s'étendent. Les zones changent de forme et de comportement. Et les êtres qui vivent dans ces zones — adaptés sur des générations à leurs conditions spécifiques — se retrouvent progressivement dans des environnements qui ne sont plus ceux pour lesquels leur corps a été forgé. Certains s'adaptent encore. Certains ne le peuvent plus. Et de nouveaux types d'adaptation émergent, inconnus jusqu'ici, dans les zones les plus instables.\n\nSurvivre à Triangulum n'a jamais été simple. Ça ne l'est plus du tout."
+          }
+        ]
+      },
+      {
+        "id": "highlights",
+        "title": "Points forts du monde",
+        "entries": [
+          {
+            "title": "Six zones, six lois",
+            "body": "Nodes stables, temps qui oscille en Chronal, gravité inverse en Alter, micro-trous noirs du Rift, rotation de Gyréa, trous blancs des Quasar."
+          },
+          {
+            "title": "Les cartes mentent",
+            "body": "Les frontières de zones migrent : la route d'hier traverse aujourd'hui un Rift."
+          },
+          {
+            "title": "Les Vestiges",
+            "body": "Rendus par les Quasar, venus d'ailleurs — réincarnés ou voyageurs d'autres mondes, nul ne sait."
+          }
+        ]
+      },
+      {
+        "id": "geography",
+        "title": "Géographie",
+        "entries": [
+          {
+            "title": "Les Nodes",
+            "body": "Nodes, les plus rares et les plus disputées. Centres politiques et commerciaux. Surpeuplées, sous pression constante, défendues par ceux qui les contrôlent."
+          },
+          {
+            "title": "Le Alter",
+            "body": "zones de gravité inversée permanente. Des civilisations entières vivent à l'envers depuis des siècles. Architecture adaptée, culture adaptée, physique adaptée. Leur monde se dégrade depuis que les zones bougent."
+          },
+          {
+            "title": "Les Rift",
+            "body": "zones proches de micro-trous noirs. Dangereuses, presque inhabitables, riches en ressources que nulle autre zone ne produit. Territoire des plus téméraires."
+          },
+          {
+            "title": "Les Loop",
+            "body": "zones de rotation permanente. La vie s'y est organisée autour du mouvement constant. Les habitants ne comprennent pas comment on peut vivre immobile."
+          },
+          {
+            "title": "Les Quasar",
+            "body": "zones d'éjection de matière issue de trous blancs. Parsemées d'objets et d'êtres venus d'ailleurs. Le marché le plus imprévisible et le plus lucratif de Triangulum. Au centre de tout :Node Prime, la capitale — seule véritable ville stable du monde. Au-delà s'étendent les zones instables, lointaines et dangereuses : créatures du vide, Inversés, animas errants."
+          }
+        ]
+      },
+      {
+        "id": "factions",
+        "title": "Factions",
+        "entries": [
+          {
+            "title": "Le Conseil des Nodes",
+            "body": "Le gouvernement de Node Prime — et le plus instable des équilibres : politique, survie, conservation, libéralisme économique, préservation des zones… Le Conseil a peur des failles et rêve pourtant de les piller. Chaque décret contredit le précédent ; c'est presque une méthode."
+          },
+          {
+            "title": "Les Wanderers",
+            "body": "Ceux qui parcourent les zones sans appartenance fixe — certains cherchent le cœur des dérèglements, d'autres une raison à tout ça, d'autres encore juste un but à leur vie. La zone la plus dangereuse n'est pas un obstacle pour un Wanderer — c'est une destination."
+          },
+          {
+            "title": "Les Récupérateurs",
+            "body": "Spécialisés dans l'extraction des ressources des Rift et la récupération des objets éjectés par les Quasar. Business lucratif, dangereux, moralement variable. Certains sont des marchands. D'autres font du commerce d'êtres vivants."
+          },
+          {
+            "title": "Les Inversés Libres — Uprising",
+            "body": "Les Reverse qui se sont regroupés en faction terroriste après des siècles de marginalisation. Attaquent les Nodes, sabotent les infrastructures, revendiquent leur zone de Alter comme territoire souverain. Considérés comme une menace existentielle par le Conseil."
+          },
+          {
+            "title": "Les Guides du Chaos",
+            "body": "Cartographes et navigateurs avec un don pour prédire les comportements des zones instables. Les plus précieux et les plus copiés de Triangulum. Chaque faction les veut. Aucune ne les possède vraiment."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "title": "Lieux Notables",
+        "entries": [
+          {
+            "title": "Node Prime",
+            "body": "La plus grande zone stable et sa capitale politique. Surpeuplée, inégalitaire, vivante. Centre de toutes les tensions de Triangulum. Le Conseil des Nodes y siège. Les Wanderers y passent. Les Récupérateurs y vendent."
+          },
+          {
+            "title": "Rift",
+            "body": "Zone Rift partiellement habitée. Architecture impossible construite dans la distorsion gravitationnelle par des générations d'ingénieurs fous ou géniaux. Les ressources qu'on y trouve n'existent nulle part ailleurs. Le prix à payer pour les extraire est proportionnel."
+          },
+          {
+            "title": "Gyréa",
+            "body": "Cœur des zones de rotation. La ville centrale tourne sur elle-même en permanence. Ses habitants ont développé une architecture et une culture entièrement basées sur le mouvement. Voir Gyréa immobile serait la fin du monde, pour eux au sens propre."
+          },
+          {
+            "title": "Le Marché du Vortex",
+            "body": "Bazar cosmique à l'entrée des Quasar. Tout ce qui est éjecté par les trous blancs y transite. Objets inconnus, êtres désorientés, matières aux propriétés inexplicables. Le marché le plus dangereux et le plus excitant de Triangulum."
+          }
+        ]
+      },
+      {
+        "id": "origins",
+        "title": "Adaptations de Triangulum",
+        "entries": [
+          {
+            "title": "Humain Node",
+            "body": "Nés dans les zones stables. Le plus proche d'un humain standard que Triangulum peut produire. Leur normalité est leur force dans les négociations avec les autres zones — et leur faiblesse dans les zones qui ne fonctionnent pas comme la leur.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Reverse",
+            "body": "Humains des Alter, adaptés à la gravité inversée sur des générations. Peuvent modifier leur propre gravité et survivre dans des environnements que les autres races jugent létaux. Politiquement marginalisés. Uprising est leur réponse.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Vestige",
+            "body": "Nul ne sait d'où viennent les Vestiges — pas même eux. Ils émergent des Quasar, rendus par les trous blancs sans souvenirs ou presque : des réflexes d'une vie qui ne s'est pas déroulée ici, des mots pour des choses qui n'existent dans aucune zone. Certains murmurent « réincarnation » ; d'autres jurent reconnaître en eux des voyageurs d'autres mondes, arrivés sans le savoir. Les Vestiges eux-mêmes évitent la question. Chacun est unique. Aucun n'appartient vraiment à Triangulum — et quelque chose, en eux, semble s'en souvenir.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Adapté des Rift",
+            "body": "Humains dont les générations d'exposition aux micro-trous noirs ont compressé et renforcé leur structure physique. Denses, résistants à des pressions impossibles pour les autres races. Vivre dans une zone normale leur semble étrangement inconfortable.",
+            "badge": "JOUABLE"
+          },
+          {
+            "title": "Gyréen",
+            "body": "Humains de Gyréa, la zone de rotation perpétuelle. Leur sens de l'équilibre dépasse tout ce qu'une zone stable peut produire. Désorientation totale dans les Nodes — leur corps cherche un mouvement qui n'est pas là.",
+            "badge": "JOUABLE"
+          }
+        ]
+      },
+      {
+        "id": "timeline",
+        "title": "Chronologie",
+        "entries": [
+          {
+            "title": "1re Transition",
+            "body": "Les six lois physiques se fixent : Nodes, Chronal, Alter, Rift, Gyréa, Quasar."
+          },
+          {
+            "title": "12e Transition · Époque des Nodes",
+            "body": "Les zones stables fédèrent les échanges. Le Conseil des Nodes impose son ordre."
+          },
+          {
+            "title": "Hors-période",
+            "body": "Les Quasar rendent des êtres venus d'ailleurs — les Vestiges. Nul ne sait d'où. Pas même eux."
+          },
+          {
+            "title": "74e Transition · Période des Dérèglements",
+            "body": "Les frontières de zones migrent, les lois débordent les cartes."
+          },
+          {
+            "title": "76e Transition — Époque actuelle",
+            "body": "Uprising conteste l'ordre des Nodes. Les Guides du Chaos, eux, sourient."
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Registre cartographique",
+        "entries": [
+          {
+            "title": "Division cartographique",
+            "body": "TRI-08 · INSTABILITÉ CROISSANTE · DÉRÈGLEMENT CONFIRMÉ"
+          },
+          {
+            "title": "Les six zones",
+            "body": "NODES · CHRONAL · ALTER · RIFT · LOOP · QUASAR"
+          },
+          {
+            "title": "Dépêche",
+            "body": "76e transition confirmée ; les relevés du secteur restent morcelés."
+          }
+        ]
+      }
+    ]
+  }
+}

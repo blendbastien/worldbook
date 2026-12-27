@@ -1,0 +1,28 @@
+const paths = {
+  search: '<circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6"/>',
+  mark: '<path d="M6 3h12v18l-6-4-6 4z"/>',
+  images: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 4-4 3 3 6-6 5 5"/>',
+  full: '<path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/>',
+  exit: '<path d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/>',
+  close: '<path d="m5 5 14 14m0-14L5 19"/>',
+  right: '<path d="m9 5 7 7-7 7"/>',
+  left: '<path d="m15 5-7 7 7 7"/>',
+  go: '<path d="M2 12h20m-7-7 7 7-7 7"/>',
+  book: '<path d="M2 5q5-2 10 1 5-3 10-1v15q-5-2-10 1-5-3-10-1zM12 6v15"/>',
+  star: '<path d="m12 1 2.4 8.6L23 12l-8.6 2.4L12 23l-2.4-8.6L1 12l8.6-2.4Z" fill="currentColor"/>',
+  down: '<path d="m6 9 6 6 6-6"/>',
+  back: '<path d="M3 12h18M10 5l-7 7 7 7"/>',
+  archive: '<path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4"/>',
+  expand: '<path d="m6 9 6-6 6 6M6 15l6 6 6-6"/>',
+  collapse: '<path d="m6 3 6 6 6-6M6 21l6-6 6 6"/>',
+  eos: '<path d="M3 20V9l3 2 3-6 3-3 3 3 3 6 3-2v11M8 20v-6l4-5 4 5v6M1 21h22"/>',
+  andromeda: '<path d="M2 16q3-4 6 0t6 0 6 0M2 20q3-4 6 0t6 0 6 0M5 12l7-10v10zm10 0V6l5 6z"/>',
+  clockwork: '<circle cx="12" cy="12" r="8"/><path d="M12 7v5l4 2M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>',
+  cordelia: '<path d="M5 18C-2 5 16 5 20 2q2 21-15 16zm-3 4L16 8m-7 7v-5m3 2h4"/>',
+  eryndor: '<path d="M21 15A10 10 0 0 1 9 3a9.5 9.5 0 1 0 12 12zM17 2l1 4 4 1-4 1-1 4-1-4-4-1 4-1z"/>',
+  hyperion: '<path d="M3 6q14 1 18-3-1 12-13 17l-2-4q6-1 9-5-8 5-11 0 5 0 9-2-8 2-10-3z"/>',
+  inertia: '<circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="13" ry="3" transform="rotate(-35 12 12)"/>',
+  nova: '<path d="m12 1 3 8 8 3-8 3-3 8-3-8-8-3 8-3zM5 5l14 14M5 19 19 5"/>',
+  triangulum: '<path d="M12 2 1 21h22zM12 21l6-9H6z"/>'
+};
+export const icon = key => `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${paths[key] || ""}</svg>`;

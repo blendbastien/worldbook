@@ -1,0 +1,307 @@
+{
+  "cordelia": {
+    "geography": [
+      {
+        "title": "La Forêt des Mille Souffles",
+        "body": "Au centre de Cordelia, les arbres de la Forêt des Mille Souffles atteignent trois cents mètres. Leur feuillage filtre en permanence la lumière. Une croyance prête une conscience à cette forêt gardée par les Chevaliers Floraux. Elle guiderait les voyageurs perdus et égarerait ceux qui cherchent à s’approprier ce qui ne leur appartient pas."
+      },
+      {
+        "title": "Les Villages de Druides",
+        "body": "Les druides ont établi des communautés prospères dans les branches des arbres géants. Chaque village a sa spécialité, du tissage de la lumière à la conservation des archives de la nature, en passant par l’herboristerie et les soins. Les villages entretiennent ensemble les voies végétales qui les relient."
+      },
+      {
+        "title": "Les Plaines Dorées",
+        "body": "À la périphérie de la forêt, des champs de fleurs magiques ponctuent les prairies lumineuses. Les marchés itinérants qui parcourent ces plaines en font le principal centre d’échanges de Cordelia."
+      },
+      {
+        "title": "Les Lisières Tachées",
+        "body": "Dans les rares secteurs où resurgissent les vestiges de l’ancien monde, la forêt noircit par plaques. Des créatures difformes y apparaissent à l’aube et les fortes pluies mettent au jour des artefacts enfouis. Ces lisières s’étendent lentement. Ailleurs, les bourgs d’Emberglow, de Firefly Forest, de Honeybrook, de Maplewick, de Willowshade et de Cinnamon Hollow conservent leur tranquillité."
+      }
+    ],
+    "factions": [
+      {
+        "title": "Les Chevaliers Floraux",
+        "body": "Peu nombreux, les Chevaliers Floraux gardent depuis des temps immémoriaux la Forêt des Mille Souffles et la Source Primordiale qui la maintient en vie. Ces êtres de trois mètres portent une armure organique qui semble pousser à même leur peau. Leur origine demeure inconnue."
+      },
+      {
+        "title": "L’Ordre des Racines Profondes",
+        "body": "Les mages et les druides de l’Ordre se consacrent à la magie végétale ancienne. Ils conservent les archives de Cordelia, y compris les récits des crimes de l’ancienne civilisation. Leur connaissance des vestiges enfouis sous les forêts est sans égale. L’Ordre choisit avec soin les informations qu’il divulgue."
+      },
+      {
+        "title": "Les Porteurs de Lumière",
+        "body": "Ces marchands et messagers itinérants relient les villages de Cordelia. Leur connaissance des itinéraires et des communautés les place parmi les premiers à remarquer une route noircie ou le silence inhabituel d’un village. Les Porteurs de Lumière connaissent la valeur de leur réseau d’information, le plus étendu de Cordelia."
+      },
+      {
+        "title": "Les Veilleurs de l’Aube",
+        "body": "Les Veilleurs de l’Aube interviennent lorsqu’une manifestation de la corruption franchit une Lisière Tachée. Peu nombreux, ces paladins se consacrent à repousser et à contenir la menace, sans en étudier les origines."
+      }
+    ],
+    "places": [
+      {
+        "title": "Sylvaris",
+        "body": "La plus grande ville de Cordelia occupe les branches d’un seul arbre millénaire, dont le tronc mesure plusieurs kilomètres de circonférence. Sylvaris se distingue par son architecture entièrement organique, ses marchés permanents et ses bibliothèques végétales. Elle fait office de capitale politique et culturelle."
+      },
+      {
+        "title": "Le Sanctuaire des Racines",
+        "body": "Le sanctuaire se trouve au cœur de la Forêt des Mille Souffles. Seuls les Chevaliers Floraux et les plus hauts dignitaires de l’Ordre des Racines Profondes y ont accès. La Source Primordiale brûle sous le sanctuaire. La nature de ce qu’elle retient demeure le secret le mieux gardé de Cordelia."
+      },
+      {
+        "title": "Les Plaines du Soleil Caché",
+        "body": "Des rivières dont la couleur varie au fil des saisons traversent ces prairies, réputées les plus paisibles du monde connu. Les marchés saisonniers et les festivals y rassemblent les habitants. En fin de journée, la lumière filtrée par la lointaine canopée de la forêt centrale prend une teinte dorée."
+      },
+      {
+        "title": "La Lisière de Vorn",
+        "body": "Il y a trois générations, un village entier a été évacué à Vorn après que quelque chose a émergé du sol. Les Veilleurs de l’Aube gardent le périmètre de cette lisière, la plus vaste de Cordelia. Ce qui a provoqué l’évacuation y reste vivant et contenu."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain Sylvestre",
+        "body": "Les Humains Sylvestres vivent depuis des générations dans les villages arboricoles. Ils sont réputés pour leur adresse. Leurs communautés accordent une grande place à l’entraide, aux traditions et à l’équilibre avec la forêt. L’usage intuitif de la magie fait partie de leur quotidien.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Sylvain",
+        "body": "Des motifs de branches et de feuilles parcourent la peau des Sylvains, êtres à la fois humanoïdes et végétaux. Ils communiquent avec les arbres anciens et ressentent l’état de la forêt comme celui de leur propre corps. Ils sont les premiers à percevoir l’expansion d’une Lisière Tachée.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Enfant de Racine",
+        "body": "Une magie végétale particulièrement ancienne et puissante imprègne ces humains dès leur naissance à proximité des Racines Profondes. Leur aptitude à comprendre et à manier les artefacts anciens en fait des alliés précieux. Elle les expose aussi aux convoitises de ceux qui recherchent ces objets.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Chevalier Floral",
+        "body": "Ces gardiens d’origine inconnue ne recrutent personne et ne justifient jamais leurs décisions. Leur présence rassure les habitants, car aucune de leurs interventions n’a échoué. Les circonstances dans lesquelles ils s’abstiennent d’agir restent une source d’inquiétude.",
+        "badge": "NON JOUABLE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "La Guerre des Sphères — jusqu’à l’An 0",
+        "body": "La Guerre des Sphères, qui a failli détruire Cordelia, tient peu de place dans l’enseignement. Des malédictions, des artefacts et des créatures corrompues subsistent de cette époque."
+      },
+      {
+        "title": "An 0 · la Grande Accalmie",
+        "body": "Les peuples déposent les armes. Les vainqueurs placent sous scellés les vestiges qu’ils veulent soustraire à toute découverte. La corruption persiste sous d’autres formes dans les régions reculées."
+      },
+      {
+        "title": "An 214 · début de l’Ère Florale",
+        "body": "La douceur de vivre devient un trait de la culture de Cordelia. Les ordres protecteurs assurent discrètement la sécurité des communautés."
+      },
+      {
+        "title": "An 1 114 — aujourd’hui",
+        "body": "Des reliques de la Guerre des Sphères refont surface et d’anciennes malédictions se manifestent de nouveau."
+      }
+    ]
+  },
+  "eryndor": {
+    "geography": [
+      {
+        "title": "Les Cités du Sang",
+        "body": "Les vampires ont établi leurs métropoles dans des forêts mortes dont les troncs s’élèvent sur plusieurs kilomètres. Chaque cité porte le nom de son seigneur, possède une esthétique propre et fixe en toute indépendance les règles qui s’appliquent aux humains. Le Primordial règne sur la Cité du Sang Écarlate et le maître de la transformation sur la Cité des Sentinelles de la Nuit Noire."
+      },
+      {
+        "title": "Les Sous-Cités Rocheuses",
+        "body": "À l’abri de la Lune Rouge, les humains ont organisé leurs propres sociétés dans un réseau souterrain de cavernes et de tunnels. Une vie collective intense anime ce dédale de galeries."
+      },
+      {
+        "title": "Les Terres Grises",
+        "body": "À la frontière entre la surface dominée par les vampires et les sous-cités humaines, les Terres Grises échappent à l’autorité des deux camps. Les Nightcrawlers, les Rénégats et les populations sans allégeance y trouvent refuge."
+      }
+    ],
+    "factions": [
+      {
+        "title": "La Noblesse du Silence",
+        "body": "Les vampires anciens gouvernent les grandes cités par la tradition et la terreur. Convaincus de la pérennité de leur ordre, ils jugent les guerres entre cités indignes de la noblesse, sans parvenir à y mettre fin."
+      },
+      {
+        "title": "Les Rénégats de l’Aube",
+        "body": "Ces vampires considèrent la Lune Rouge comme une prison cosmique qui entrave l’évolution de leur espèce. Ils cherchent à la briser, sans que la portée de cette entreprise soit connue. La Noblesse les traque et les humains les redoutent."
+      },
+      {
+        "title": "La Résistance des Profondeurs",
+        "body": "Ce réseau humain mène une guérilla permanente depuis les sous-cités rocheuses. Ses cellules isolées ne partagent leurs renseignements qu’avec précaution. La Résistance profite des guerres entre cités pour assurer la survie des communautés souterraines et étendre leur territoire."
+      },
+      {
+        "title": "Les Chasseurs de l’Aube",
+        "body": "Les Chasseurs mènent des offensives en surface avec des armes conçues dans les sous-cités pour combattre les vampires. Ils traquent les seigneurs isolés et attaquent les convois. Ces opérations leur valent une réputation de héros chez une partie de la population, tandis que d’autres les jugent dangereusement téméraires."
+      },
+      {
+        "title": "Les Soumis",
+        "body": "Ces humains ont accepté des prélèvements réguliers de vitalité en échange de la protection des vampires. Leurs motivations varient selon les circonstances. Les cités bénéficient de cet accord, qui vaut aux Soumis le mépris de la Résistance."
+      }
+    ],
+    "places": [
+      {
+        "title": "La Cité du Sang Écarlate",
+        "body": "Une forteresse organique s’élève parmi les séquoias morts. Elle abrite le siège du Vampire Primordial, le plus ancien et le plus puissant des vampires, dont le véritable nom reste inconnu. La Cité du Sang Écarlate fait office de capitale politique lorsque les cités vampiriques acceptent de négocier entre elles."
+      },
+      {
+        "title": "La Cité des Sentinelles de la Nuit Noire",
+        "body": "Les déplacements dans cette cité verticale se font principalement en vol. Son seigneur vampire maîtrise mieux que quiconque la transformation en chauve-souris géante. La population comprend aussi des humains placés sous sa protection."
+      },
+      {
+        "title": "Les Catacombes de Fer",
+        "body": "Plusieurs centaines de milliers d’humains habitent ce réseau de tunnels long de plusieurs dizaines de kilomètres. Les Catacombes de Fer forment le plus vaste ensemble de sous-cités connu et abritent le centre de la Résistance des Profondeurs. La roche profonde les rend inaccessibles aux vampires."
+      },
+      {
+        "title": "Les Terres Grises",
+        "body": "Les Terres Grises abritent des marchés clandestins, des refuges pour les Nightcrawlers et des lieux de rencontre pour les Rénégats. Les lois des cités vampiriques et humaines n’y ont pas cours. C’est le seul territoire où un humain peut rencontrer un vampire sans devenir d’emblée sa proie."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Humain de Surface",
+        "body": "Les humains restés à la surface vivent sous protection vampirique ou assurent leur survie dans les Terres Grises. Endurcis et méfiants, ils ont appris à négocier leur place dans des sociétés où la vitalité humaine constitue une ressource.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Humain des Profondeurs",
+        "body": "Nés et élevés dans les sous-cités rocheuses, les Humains des Profondeurs ont développé une culture distincte de celle de la surface. Leur connaissance des tunnels est sans égale et leur vue dans l’obscurité rivalise presque avec celle des vampires.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Vampire",
+        "body": "Les vampires se nourrissent de vitalité humaine et la Lune Rouge amplifie leurs pouvoirs. Leur longévité confine à l’immortalité. Dans les cours vampiriques, les rivalités meurtrières se nourrissent de siècles d’alliances et de trahisons.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Nightcrawler",
+        "body": "Les Nightcrawlers sont des humains qui ont survécu à une morsure vampirique sans se transformer en vampires. Un contact physique prolongé leur fait absorber involontairement la vitalité d’autrui. Partagés entre leurs deux natures, ils se cachent des humains comme des vampires.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Vampire Primordial",
+        "body": "Les Primordiaux sont les plus anciens vampires. Leur puissance dépasse celle des vampires ordinaires dans des proportions qui n’ont jamais pu être mesurées. Leur nombre exact demeure inconnu. Il pourrait en exister trois, voire moins.",
+        "badge": "NON JOUABLE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "An 1 de la Nuit",
+        "body": "Les seigneurs vampires provoquent la chute du Voile des Cendres par un rituel destiné à les soustraire au soleil. Le dernier lever du jour entre dans la légende."
+      },
+      {
+        "title": "An 24",
+        "body": "Les Treize Cités du Sang prennent le nom de leurs seigneurs à leur fondation. La magie du sang y atteint son apogée et imprègne jusqu’aux murs des cités."
+      },
+      {
+        "title": "An 287",
+        "body": "Les humains achèvent la construction des premières sous-cités, hors de portée des cours vampiriques."
+      },
+      {
+        "title": "An 1 950",
+        "body": "Les guerres entre les Treize Cités s’intensifient. Les humains profitent des divisions vampiriques pour agrandir les sous-cités."
+      },
+      {
+        "title": "An 1 987 de la Nuit — aujourd’hui",
+        "body": "La nuit persiste sur Eryndor. Les humains et les vampires traquent les Nightcrawlers, contraints de vivre cachés."
+      }
+    ]
+  },
+  "hyperion": {
+    "geography": [
+      {
+        "title": "Les cinq îles-couronnes",
+        "body": "Celesmond, Aubevent, Hautecime, Orvalon et Griseciel sont les cinq îles-couronnes qui dominent les ciels d’Hyperion."
+      },
+      {
+        "title": "Celesmond",
+        "body": "La plus vaste des îles-continents d’Hyperion est aussi le principal centre économique du monde flottant. Plusieurs nations se partagent cette île surpeuplée. Les guerres territoriales fragilisent régulièrement leur équilibre politique."
+      },
+      {
+        "title": "Les Îles Errantes",
+        "body": "Ces petits fragments dérivent lentement avec les villages de fortune des Nomades du Vent. Leurs habitants disposent d’une grande liberté et vivent dans des conditions de dénuement extrême."
+      },
+      {
+        "title": "L’Archipel des Tempêtes",
+        "body": "Des conditions météorologiques extrêmes règnent sur ces îles de taille moyenne. Aucun État ne revendique officiellement l’archipel, bien que tous en exploitent clandestinement les gisements de minéraux rares."
+      },
+      {
+        "title": "Le Couloir Ascendant",
+        "body": "Dans ce secteur, des objets et des matières d’origine inconnue remontent de la Mer de Nuages. Le phénomène attire des expéditions scientifiques. Des laboratoires improvisés et des marchés clandestins se concentrent le long du Couloir."
+      }
+    ],
+    "factions": [
+      {
+        "title": "Les Conseils Royaux de Celesmond",
+        "body": "Ces oligarchies gouvernent les grandes îles. Elles contrôlent les ressources, les routes commerciales et la circulation des informations sur la Mer de Nuages. Un accord tacite lie les Conseils, qui gardent secret ce qui se trouve sous les nuages."
+      },
+      {
+        "title": "La Flotte Libre des Cieux Fracturés",
+        "body": "La Flotte rassemble des pirates qui disposent de leurs propres îles, de leur monnaie et d’un code commun. Ses vaisseaux suivent les courants aériens à travers les ciels d’Hyperion. La Flotte surpasse en puissance certains gouvernements et la corruption y est moins répandue que dans la plupart d’entre eux."
+      },
+      {
+        "title": "Les Nomades du Vent",
+        "body": "Les Nomades des Îles Errantes connaissent les courants aériens mieux que tout autre peuple. Attachés à leur indépendance, ils consacrent leurs efforts à réunir les ressources nécessaires à la poursuite de leur dérive, sans ambition territoriale ou politique."
+      },
+      {
+        "title": "Les Lève-Voile",
+        "body": "Les Lève-Voile s’approchent délibérément de la Mer de Nuages pour observer ses anomalies et recueillir ce qui en remonte. Ils cherchent des réponses aux questions que les gouvernements préfèrent taire. Certains les considèrent comme des visionnaires, d’autres jugent leur entreprise insensée."
+      }
+    ],
+    "places": [
+      {
+        "title": "Celesmond — Cœur des Hauts",
+        "body": "La capitale politique et commerciale de la plus grande île-continent s’étend à la verticale sur plusieurs kilomètres. Les échanges marchands s’y poursuivent jour et nuit. La ville concentre les luttes de pouvoir et les intrigues des nations qui se partagent Celesmond."
+      },
+      {
+        "title": "Port Fracas",
+        "body": "Des centaines de coques de vaisseaux abandonnés, soudées les unes aux autres, forment la principale île pirate de la Flotte Libre des Cieux Fracturés. Port Fracas s’est développé au fil des décennies sans plan d’ensemble. Seule la loi de la Flotte s’applique dans ce refuge des exclus d’Hyperion."
+      },
+      {
+        "title": "Le Couloir Ascendant",
+        "body": "Le marché clandestin le plus actif d’Hyperion se tient dans le Couloir Ascendant. Les remontées de la Mer de Nuages comprennent des objets non identifiés et des matières aux propriétés inexpliquées. Depuis quelques mois, des signaux structurés en proviennent également."
+      },
+      {
+        "title": "Le Bord",
+        "body": "Cette falaise d’une Grande Île surplombe directement la Mer de Nuages. Lieu de pèlerinage associé au désespoir, le Bord accueille aussi les postes d’observation permanents des Lève-Voile. Les gouvernements n’ont pas les moyens d’imposer l’interdiction d’accès qu’ils souhaitent."
+      }
+    ],
+    "origins": [
+      {
+        "title": "Aéro-Humain",
+        "body": "Des générations de vie en altitude ont doté les Aéro-Humains de poumons développés et d’un équilibre naturel sur les terrains instables. Le vide ne leur donne pas le vertige. Leurs cultures varient considérablement d’une île à l’autre.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Pirate des Cieux",
+        "body": "Nés à bord des vaisseaux de la Flotte ou recrutés très jeunes, les Pirates des Cieux apprennent à lire les courants et à combattre en vol. Leur identité repose sur un code d’honneur commun et sur la loyauté envers leur équipage, qui prime toute autre allégeance.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Nomade du Vent",
+        "body": "Les Nomades des Îles Errantes limitent leurs possessions à ce qu’ils peuvent porter. Leur mobilité et leur connaissance des courants leur permettent de survivre avec très peu de ressources.",
+        "badge": "JOUABLE"
+      },
+      {
+        "title": "Lève-Voile",
+        "body": "Les Lève-Voile consacrent leur vie à l’étude de la Limite. Une curiosité extrême, une grande résistance physique et un équipement spécialisé leur permettent d’en explorer les abords. Ils détiennent des informations que les gouvernements préféreraient leur cacher.",
+        "badge": "JOUABLE"
+      }
+    ],
+    "timeline": [
+      {
+        "title": "An 0 · l’Ascension",
+        "body": "Les îles s’élèvent au-dessus de la Mer de Nuages. Le secret entoure dès lors ce qui se trouve en dessous."
+      },
+      {
+        "title": "An ~380 · Ère des Couronnes",
+        "body": "Les Conseils Royaux se partagent les ciels d’Hyperion, île par île."
+      },
+      {
+        "title": "An 1 542",
+        "body": "La Flotte Libre des Cieux Fracturés établit son refuge à Port Fracas."
+      },
+      {
+        "title": "An 1 590",
+        "body": "Des vents anormaux remontent du Couloir Ascendant. Les dirigeants gardent pour eux ce qu’ils savent du phénomène."
+      },
+      {
+        "title": "An 1 602 — aujourd’hui",
+        "body": "La maîtrise de la technologie gravitationnelle est devenue l’enjeu d’une course pour la domination des ciels d’Hyperion."
+      }
+    ]
+  }
+}

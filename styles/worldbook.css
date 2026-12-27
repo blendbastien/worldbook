@@ -1,9 +1,131 @@
-.lh-frame .window-content { padding: 0; overflow: hidden; background: #050812; }
-.lh-frame .lh-iframe { width: 100%; height: 100%; border: 0; display: block; background: #050812; }
-.lh-wb-btn { margin: 4px 0; width: 100%; background: linear-gradient(90deg,#0a1024,#12203f); color: #dfe6ff; border: 1px solid #3aa0ff88; border-radius: 4px; padding: 5px 8px; font-size: 12px; letter-spacing: .06em; cursor: pointer; }
-.lh-wb-btn:hover { border-color: #7ff6ff; box-shadow: 0 0 10px #7ff6ff55; }
+/* Le lecteur gère son propre thème dans l’iframe. Limiter les règles
+   globales au Worldbook pour ne pas modifier les autres fenêtres Manhwa. */
+#lh-worldbook .window-content {
+  padding: 0;
+  overflow: hidden;
+  background: #080c16;
+}
 
-/* v1.1 : agrandissement plein écran demandé depuis la page */
-.lh-frame.lh-maxi{position:fixed !important;inset:0 !important;width:100vw !important;height:100vh !important;max-width:none !important;max-height:none !important;border-radius:0 !important;z-index:9999 !important;}
-.lh-frame.lh-maxi .window-header{display:none;}
-.lh-frame:fullscreen{background:#02020c;}
+#lh-worldbook .lh-iframe {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  background: #080c16;
+}
+
+#lh-worldbook.lh-maxi {
+  position: fixed !important;
+  inset: 0 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  max-width: none !important;
+  max-height: none !important;
+  transform: none !important;
+  border: 0;
+  border-radius: 0;
+}
+
+#lh-worldbook.lh-maxi :is(.window-header, .window-resize-handle) {
+  display: none;
+}
+
+.lh-wb-btn {
+  flex: 1 0 100%;
+  width: 100%;
+  margin: 4px 0;
+  padding: 5px 8px;
+  color: #e6effc;
+  background: linear-gradient(100deg, #0b1325, #172b45);
+  border: 1px solid #6889b5;
+  border-radius: 3px;
+  font-size: 13px;
+  letter-spacing: .04em;
+}
+
+.lh-wb-btn:is(:hover, :focus-visible) {
+  border-color: #b6deff;
+  color: white;
+}
+
+/* Aperçu des illustrations dans DialogV2. */
+.lh-imdlg .lh-source {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  font-weight: 600;
+}
+
+.lh-imdlg .lh-source select {
+  min-width: 0;
+  flex: 1 1 18rem;
+  font-weight: 400;
+}
+
+.lh-imdlg .lh-imhint {
+  margin: 8px 0 14px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.lh-imdlg .lh-imlist {
+  max-height: min(64dvh, calc(100dvh - 230px));
+  min-height: 70px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 4px;
+}
+
+.lh-imdlg .lh-imrow {
+  display: grid;
+  grid-template-columns: min(17vw, 106px) minmax(0, 1fr) 32px 32px;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.lh-imdlg .lh-imrow + .lh-imrow {
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+
+.lh-imdlg .lh-imrow img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 0;
+  border-radius: 3px;
+  background: #080c16;
+}
+
+.lh-imdlg .lh-imrow b {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lh-imdlg .lh-unavailable b::after {
+  content: " · Image indisponible";
+  font-weight: normal;
+  font-size: 12px;
+}
+
+.lh-imdlg .lh-imrow input {
+  width: 100%;
+  font-size: 12px;
+}
+
+.lh-imdlg .lh-imrow button {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  margin: 0;
+  align-self: end;
+}
+
+@media (max-width: 450px) {
+  .lh-imdlg .lh-imrow { grid-template-columns: minmax(0, 1fr) 32px 32px; }
+  .lh-imdlg .lh-imrow img { display: none; }
+}
